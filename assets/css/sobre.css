@@ -10,7 +10,7 @@
 /* Breadcrumb */
 .breadcrumb {
   font-size: 14px;
-  color: #555;
+  color: var(--include-roxo-escuro);
   margin-bottom: 40px;
 }
 

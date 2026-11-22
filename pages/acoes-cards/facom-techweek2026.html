@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ações | #include&lt;girls&gt;</title>
+  <link rel="icon" type="image/png" href="/assets/img/logos-include/simbolo-rosa.png">
+  <!-- Tipografia Rawline mantida apenas para os Web Components do GovBR-DS -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rawline:wght@400;500;600;700&display=swap">
+  <!-- Font Awesome para os ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+  <!-- CSS Base do GovBR-DS -->
+  <link rel="stylesheet" href="/node_modules/@govbr-ds/core/dist/core.min.css">
+
+  <!-- 1. Estilos Globais (Header, Footer, Variáveis) -->
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <!-- 2. Estilo Específico da página Sobre -->
+  <link rel="stylesheet" href="/assets/css/sobre.css">
+  <!-- 3. Estilos Específicos dos Posts da Página de Ações -->
+  <link rel="stylesheet" href="/assets/css/acoes.css">
+</head>
+<body>
+
+  <!-- 1. BARRA BRASIL (GOV.BR) -->
+  <header class="barra-brasil">
+    <div class="logo-gov">
+      <a href="https://www.gov.br" target="_blank" title="Acessar portal gov.br">
+        <img src="/assets/img/logos/gov-br.png" alt="gov.br" style="height: 24px;">
+      </a>
+    </div>
+    <nav class="links-gov" aria-label="Acesso rápido gov.br">
+      <a href="https://www.gov.br/pt-br/orgaos-do-governo" target="_blank">ÓRGÃOS DO GOVERNO</a>
+      <span class="separador">|</span>
+      <a href="https://www.gov.br/acessoainformacao/pt-br" target="_blank">ACESSO À INFORMAÇÃO</a>
+      <span class="separador">|</span>
+      <a href="https://www.gov.br/governodigital/pt-br/legislacao" target="_blank">LEGISLAÇÃO</a>
+    </nav>
+  </header>
+
+  <!-- ===================================================================
+        CABEÇALHO + MENU LATERAL
+       =================================================================== -->
+  <div class="header-container">
+    <div class="header-left">
+      <button
+        type="button"
+        class="br-button circle small btn-menu-trigger"
+        id="btn-abrir-menu"
+        aria-label="Abrir menu principal"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+      >
+        <i class="fas fa-bars" aria-hidden="true"></i>
+      </button>
+
+      <div class="header-logo">
+        <a href="/index.html">
+          <img src="/assets/img/logos-include/include-completo-roxo.svg" alt="Logotipo Oficial do Projeto Include Girls" style="height: 48px;">
+        </a>
+      </div>
+    </div>
+
+    <!-- Controles de Acessibilidade -->
+    <div class="header-actions">
+      <div class="acessibilidade-titulo">Acessibilidade</div>
+      <div class="acessibilidade-botoes">
+        <button type="button" class="br-button circle small" aria-label="Diminuir fonte">A-</button>
+        <button type="button" class="br-button circle small" aria-label="Fonte normal">A</button>
+        <button type="button" class="br-button circle small" aria-label="Aumentar fonte">A+</button>
+        <button type="button" class="br-button circle small icone-contraste" aria-label="Alto contraste">
+          <i class="fas fa-adjust" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MENU LATERAL ESQUERDO -->
+  <div class="br-menu include-menu" id="main-navigation" aria-hidden="true">
+    <div class="menu-scrim" id="menu-scrim"></div>
+
+    <div class="menu-panel" role="dialog" aria-modal="true" aria-label="Menu de navegação principal">
+      <div>
+        <div class="menu-header">
+          <div class="menu-header-top">
+            <div class="menu-logo-box">
+              <img src="/assets/img/logos-include/include-completo-roxo.svg" alt="Logo #include<girls>">
+            </div>
+            <button type="button" class="menu-close-btn" id="btn-fechar-menu" aria-label="Fechar menu">
+              <i class="fas fa-times" aria-hidden="true"></i>
+            </button>
+          </div>
+
+          <div class="menu-instituicao">
+            <span class="titulo-ufu">Universidade Federal de Uberlândia</span>
+            <span class="subtitulo-facom">Faculdade de Computação</span>
+          </div>
+        </div>
+
+        <nav class="menu-body" aria-label="Menu lateral">
+          <ul class="menu-lista">
+            <li>
+              <a class="menu-item" href="../../index.html">
+                <span class="icon"><i class="fas fa-home" aria-hidden="true"></i></span>
+                <span class="content">Início</span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="../acoes.html">
+                <span class="icon"><i class="fas fa-female" aria-hidden="true"></i></span>
+                <span class="content">Ações</span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="../publicacoes.html">
+                <span class="icon"><i class="fas fa-file-alt" aria-hidden="true"></i></span>
+                <span class="content">Publicações</span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="../premiacoes.html">
+                <span class="icon"><i class="fas fa-trophy" aria-hidden="true"></i></span>
+                <span class="content">Premiações</span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="../material.html">
+                <span class="icon"><i class="fas fa-folder" aria-hidden="true"></i></span>
+                <span class="content">Material</span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="../sobre.html">
+                <span class="icon"><i class="fas fa-info-circle" aria-hidden="true"></i></span>
+                <span class="content">Sobre</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+
+
+      <div class="menu-footer">
+        <p class="menu-footer-titulo">Redes Sociais</p>
+        <div class="menu-footer-redes">
+          <a href="https://www.instagram.com/includegirls.ufu/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <i class="fab fa-instagram" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.facebook.com/includegirls.ufu/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <i class="fab fa-facebook-f" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<main class="container-alinhamento main-sobre main-acoes">
+
+    <!-- Breadcrumb (Caminho de navegação) -->
+    <nav class="breadcrumb" aria-label="Caminho de navegação">
+      <a href="/index.html" aria-label="Voltar para a página inicial"><i class="fas fa-home" aria-hidden="true"></i></a>
+      <span class="separador" aria-hidden="true">&gt;</span>
+      <a href="/pages/acoes.html" aria-label="Voltar para Ações">Ações</a>
+      <span class="separador" aria-hidden="true">&gt;</span>
+      <span>FACOM Tech Week 2026</span>
+    </nav>
+
+    <!-- Título acessível para leitores de tela (preserva o visual limpo da imagem) -->
+    <h1 class="sr-only">Ações do Projeto #include&lt;girls&gt;</h1>
+
+
+
+
+<!-- ===================================================================
+        CONTEÚDO PRINCIPAL - DETALHE DA NOTÍCIA / AÇÃO
+       =================================================================== -->
+    <!-- ARTIGO DA NOTÍCIA -->
+    <!-- GRID OFICIAL GOVBR-DS (100% da largura nos 3 breakpoints: 4/4, 8/8, 12/12) -->
+    <div class="row">
+      <div class="col-sm-4 col-md-8 col-lg-12">
+
+        <article class="noticia-artigo">
+
+          <!-- 1. TÍTULO PRINCIPAL DA NOTÍCIA (TOPO) -->
+          <h1 class="noticia-titulo">
+            #include&lt;girls&gt; participa da FACOM TechWeek 2026
+          </h1>
+
+          <p class="noticia-meta">
+  <i class="far fa-calendar-alt" aria-hidden="true"></i>
+  <span>Publicado em <time datetime="2026-10-24">24/10/2026</time></span>
+</p>
+
+          <!-- 2. FOTO PRINCIPAL DA NOTÍCIA -->
+          <figure class="noticia-figura">
+            <img
+              src="/assets/img/acoes/facom-techweek2026-capa.png"
+              alt="Participantes do #include&lt;girls&gt; durante a FACOM TechWeek 2026"
+              class="noticia-imagem"
+            >
+          </figure>
+
+          <!-- 3. LINHA DIVISÓRIA PADRÃO GOVBR-DS -->
+          <hr class="br-divider noticia-divisor" aria-hidden="true">
+
+          <!-- 4. SUBTÍTULO / CHAMADA DE ABERTURA DO TEXTO -->
+          <h2 class="noticia-subtitulo">
+            Facom TechWeek celebrando o VI Meninas na Computação!! 👩🏻‍💻💜
+          </h2>
+
+          <!-- =================================================================
+                5. ÁREA DO TEXTO PRINCIPAL DA NOTÍCIA
+                - Escreva cada parágrafo dentro de uma tag <p>...</p>.
+                - Use <strong>texto</strong> para negrito e <em>texto</em> para itálico.
+                - Para escrever o nome do projeto, use: #include &lt;girls&gt;
+               ================================================================= -->
+          <div class="noticia-texto">
+
+            <p>
+              Teve painel de empreendedorismo com Luciana Carvalho, Cynthia Guerra Braga e Lorrayne Paraiso Carneiro Flor, que trouxeram histórias e aprendizados inspiradores, minicurso da Levty com Samara Lobato e Izabela Brant, cheio de prática e troca.
+            </p>
+            <p>
+              E fechamos com a apresentação de pôsteres das nossas meninas da Facom, mostrando todo o talento que a gente tem em casa!
+            </p>
+            <!-- Adicione novos parágrafos <p>...</p> abaixo conforme necessário -->
+            <p>Valeu demais a todas que estiveram com a gente no VI Meninas na Computação! 💘</p>
+
+          </div>
+          <p> </p>
+          <!-- 6. Fotos -->
+          <h2 class="noticia-subtitulo">
+            FOTOS
+          </h2>
+          <!-- =================================================================
+            6. GALERIA DE FOTOS DA NOTÍCIA (GRID OFICIAL GOVBR-DS)
+            - Mobile (sm - 4 cols): col-sm-2 -> 2 fotos por linha
+            - Tablet (md - 8 cols): col-md-4 -> 2 fotos por linha
+            - Desktop (lg - 12 cols): col-lg-3 -> 4 fotos por linha
+
+            COMO ADICIONAR OU SUBSTITUIR FOTOS:
+            1. Salve as fotos na pasta: /assets/img/acoes/
+            2. No atributo href="..." da tag <a>, informe o link da imagem em
+               tamanho original (ex: "/assets/img/acoes/sarau-foto-01.jpg")
+               ou um link externo (ex: álbum no Google Drive / Flickr).
+            3. No atributo src="..." da tag <img>, coloque o caminho da foto.
+            4. Preencha o alt="..." com uma descrição breve da imagem.
+            5. Para mais de 8 fotos, basta copiar e colar um bloco
+               <div class="col-sm-2 col-md-4 col-lg-3 mb-3">...</div> dentro de .row.
+           ================================================================= -->
+      <section class="noticia-galeria" aria-label="Galeria de imagens da ação">
+
+
+        <div class="row">
+
+          <!-- FOTO 1 -->
+          <div class="col-sm-2 col-md-4 col-lg-3 mb-3">
+            <a
+              href="/assets/img/acoes/facom-techweek2026/tw2026-01.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="noticia-galeria-link"
+              aria-label="Abrir imagem 1 do Sarau Cultural em tamanho original"
+            >
+              <img
+                src="/assets/img/acoes/facom-techweek2026/tw2026-01.jpg"
+                alt="Descrição da foto 1 do Sarau Cultural"
+                loading="lazy"
+              >
+            </a>
+          </div>
+
+          <!-- FOTO 2 -->
+          <div class="col-sm-2 col-md-4 col-lg-3 mb-3">
+            <a
+              href="/assets/img/acoes/facom-techweek2026/tw2026-02.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="noticia-galeria-link"
+              aria-label="Abrir imagem 2 do Sarau Cultural em tamanho original"
+            >
+              <img
+                src="/assets/img/acoes/facom-techweek2026/tw2026-02.jpg"
+                alt="Descrição da foto 2 do Sarau Cultural"
+                loading="lazy"
+              >
+            </a>
+          </div>
+
+          <!-- FOTO 3 -->
+          <div class="col-sm-2 col-md-4 col-lg-3 mb-3">
+            <a
+              href="/assets/img/acoes/facom-techweek2026/tw2026-03.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="noticia-galeria-link"
+              aria-label="Abrir imagem 3 do Sarau Cultural em tamanho original"
+            >
+              <img
+                src="/assets/img/acoes/facom-techweek2026/tw2026-03.jpg"
+                alt="Descrição da foto 3 do Sarau Cultural"
+                loading="lazy"
+              >
+            </a>
+          </div>
+
+          <!-- FOTO 4 -->
+          <div class="col-sm-2 col-md-4 col-lg-3 mb-3">
+            <a
+              href="/assets/img/acoes/facom-techweek2026/tw2026-04.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="noticia-galeria-link"
+              aria-label="Abrir imagem 4 do Sarau Cultural em tamanho original"
+            >
+              <img
+                src="/assets/img/acoes/facom-techweek2026/tw2026-04.jpg"
+                alt="Descrição da foto 4 do Sarau Cultural"
+                loading="lazy"
+              >
+            </a>
+          </div>
+
+          <!-- FOTO 5 -->
+          <div class="col-sm-2 col-md-4 col-lg-3 mb-3">
+            <a
+              href="/assets/img/acoes/facom-techweek2026/tw2026-05.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="noticia-galeria-link"
+              aria-label="Abrir imagem 5 do Sarau Cultural em tamanho original"
+            >
+              <img
+                src="/assets/img/acoes/facom-techweek2026/tw2026-05.jpg"
+                alt="Descrição da foto 5 do Sarau Cultural"
+                loading="lazy"
+              >
+            </a>
+          </div>
+
+          <!-- FOTO 6 -->
+          <div class="col-sm-2 col-md-4 col-lg-3 mb-3">
+            <a
+              href="/assets/img/acoes/facom-techweek2026/tw2026-06.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="noticia-galeria-link"
+              aria-label="Abrir imagem 6 do Sarau Cultural em tamanho original"
+            >
+              <img
+                src="/assets/img/acoes/facom-techweek2026/tw2026-06.jpg"
+                alt="Descrição da foto 6 do Sarau Cultural"
+                loading="lazy"
+              >
+            </a>
+          </div>
+
+          <!-- FOTO 7 -->
+          <div class="col-sm-2 col-md-4 col-lg-3 mb-3">
+            <a
+              href="/assets/img/acoes/facom-techweek2026/tw2026-07.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="noticia-galeria-link"
+              aria-label="Abrir imagem 7 da FACOM TechWeek 2026 em tamanho original"
+            >
+              <img
+                src="/assets/img/acoes/facom-techweek2026/tw2026-07.jpg"
+                alt="Descrição da foto 7 da FACOM TechWeek 2026"
+                loading="lazy"
+              >
+            </a>
+          </div>
+
+          <!-- FOTO 8 -->
+          <div class="col-sm-2 col-md-4 col-lg-3 mb-3">
+            <a
+              href="/assets/img/acoes/facom-techweek2026/tw2026-08.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="noticia-galeria-link"
+              aria-label="Abrir imagem 8 da FACOM TechWeek 2026 em tamanho original"
+            >
+              <img
+                src="/assets/img/acoes/facom-techweek2026/tw2026-08.jpg"
+                alt="Descrição da foto 8 da FACOM TechWeek 2026"
+                loading="lazy"
+              >
+            </a>
+          </div>
+
+          <!-- FOTO 9 -->
+          <div class="col-sm-2 col-md-4 col-lg-3 mb-3">
+            <a
+              href="/assets/img/acoes/facom-techweek2026/tw2026-09.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="noticia-galeria-link"
+              aria-label="Abrir imagem 9 da FACOM TechWeek 2026 em tamanho original"
+            >
+              <img
+                src="/assets/img/acoes/facom-techweek2026/tw2026-09.jpg"
+                alt="Descrição da foto 9 da FACOM TechWeek 2026"
+                loading="lazy"
+              >
+            </a>
+          </div>
+
+          <!-- FOTO 10 -->
+          <div class="col-sm-2 col-md-4 col-lg-3 mb-3">
+            <a
+              href="/assets/img/acoes/facom-techweek2026/tw2026-10.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="noticia-galeria-link"
+              aria-label="Abrir imagem 10 da FACOM TechWeek 2026 em tamanho original"
+            >
+              <img
+                src="/assets/img/acoes/facom-techweek2026/tw2026-10.jpg"
+                alt="Descrição da foto 10 da FACOM TechWeek 2026"
+                loading="lazy"
+              >
+            </a>
+          </div>
+
+          <!-- FOTO 11 -->
+          <div class="col-sm-2 col-md-4 col-lg-3 mb-3">
+            <a
+              href="/assets/img/acoes/facom-techweek2026/tw2026-11.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="noticia-galeria-link"
+              aria-label="Abrir imagem 11 da FACOM TechWeek 2026 em tamanho original"
+            >
+              <img
+                src="/assets/img/acoes/facom-techweek2026/tw2026-11.jpg"
+                alt="Descrição da foto 11 da FACOM TechWeek 2026"
+                loading="lazy"
+              >
+            </a>
+          </div>
+
+          <!-- FOTO 12 -->
+          <div class="col-sm-2 col-md-4 col-lg-3 mb-3">
+            <a
+              href="/assets/img/acoes/facom-techweek2026/tw2026-12.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="noticia-galeria-link"
+              aria-label="Abrir imagem 12 da FACOM TechWeek 2026 em tamanho original"
+            >
+              <img
+                src="/assets/img/acoes/facom-techweek2026/tw2026-12.jpg"
+                alt="Descrição da foto 12 da FACOM TechWeek 2026"
+                loading="lazy"
+              >
+            </a>
+          </div>
+
+          <!-- FOTO 13 -->
+          <div class="col-sm-2 col-md-4 col-lg-3 mb-3">
+            <a
+              href="/assets/img/acoes/facom-techweek2026/tw2026-13.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="noticia-galeria-link"
+              aria-label="Abrir imagem 13 da FACOM TechWeek 2026 em tamanho original"
+            >
+              <img
+                src="/assets/img/acoes/facom-techweek2026/tw2026-13.jpg"
+                alt="Descrição da foto 13 da FACOM TechWeek 2026"
+                loading="lazy"
+              >
+            </a>
+          </div>
+
+          <!-- FOTO 14 -->
+          <div class="col-sm-2 col-md-4 col-lg-3 mb-3">
+            <a
+              href="/assets/img/acoes/facom-techweek2026/tw2026-14.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="noticia-galeria-link"
+              aria-label="Abrir imagem 14 da FACOM TechWeek 2026 em tamanho original"
+            >
+              <img
+                src="/assets/img/acoes/facom-techweek2026/tw2026-14.jpg"
+                alt="Descrição da foto 14 da FACOM TechWeek 2026"
+                loading="lazy"
+              >
+            </a>
+          </div>
+
+          <!-- FOTO 15 -->
+          <div class="col-sm-2 col-md-4 col-lg-3 mb-3">
+            <a
+              href="/assets/img/acoes/facom-techweek2026/tw2026-15.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="noticia-galeria-link"
+              aria-label="Abrir imagem 15 da FACOM TechWeek 2026 em tamanho original"
+            >
+              <img
+                src="/assets/img/acoes/facom-techweek2026/tw2026-15.jpg"
+                alt="Descrição da foto 15 da FACOM TechWeek 2026"
+                loading="lazy"
+              >
+            </a>
+          </div>
+
+          <!-- FOTO 16 -->
+          <div class="col-sm-2 col-md-4 col-lg-3 mb-3">
+            <a
+              href="/assets/img/acoes/facom-techweek2026/tw2026-16.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="noticia-galeria-link"
+              aria-label="Abrir imagem 16 da FACOM TechWeek 2026 em tamanho original"
+            >
+              <img
+                src="/assets/img/acoes/facom-techweek2026/tw2026-16.jpg"
+                alt="Descrição da foto 16 da FACOM TechWeek 2026"
+                loading="lazy"
+              >
+            </a>
+          </div>
+
+          <!-- FOTO 17 -->
+          <div class="col-sm-2 col-md-4 col-lg-3 mb-3">
+            <a
+              href="/assets/img/acoes/facom-techweek2026/tw2026-17.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="noticia-galeria-link"
+              aria-label="Abrir imagem 17 da FACOM TechWeek 2026 em tamanho original"
+            >
+              <img
+                src="/assets/img/acoes/facom-techweek2026/tw2026-17.jpg"
+                alt="Descrição da foto 17 da FACOM TechWeek 2026"
+                loading="lazy"
+              >
+            </a>
+          </div>
+
+          <!-- FOTO 18 -->
+          <div class="col-sm-2 col-md-4 col-lg-3 mb-3">
+            <a
+              href="/assets/img/acoes/facom-techweek2026/tw2026-18.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="noticia-galeria-link"
+              aria-label="Abrir imagem 18 da FACOM TechWeek 2026 em tamanho original"
+            >
+              <img
+                src="/assets/img/acoes/facom-techweek2026/tw2026-18.jpg"
+                alt="Descrição da foto 18 da FACOM TechWeek 2026"
+                loading="lazy"
+              >
+            </a>
+          </div>
+
+          <!-- FOTO 19 -->
+          <div class="col-sm-2 col-md-4 col-lg-3 mb-3">
+            <a
+              href="/assets/img/acoes/facom-techweek2026/tw2026-19.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="noticia-galeria-link"
+              aria-label="Abrir imagem 19 da FACOM TechWeek 2026 em tamanho original"
+            >
+              <img
+                src="/assets/img/acoes/facom-techweek2026/tw2026-19.jpg"
+                alt="Descrição da foto 19 da FACOM TechWeek 2026"
+                loading="lazy"
+              >
+            </a>
+          </div>
+
+          <!-- FOTO 20 -->
+          <div class="col-sm-2 col-md-4 col-lg-3 mb-3">
+            <a
+              href="/assets/img/acoes/facom-techweek2026/tw2026-20.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="noticia-galeria-link"
+              aria-label="Abrir imagem 20 da FACOM TechWeek 2026 em tamanho original"
+            >
+              <img
+                src="/assets/img/acoes/facom-techweek2026/tw2026-20.jpg"
+                alt="Descrição da foto 20 da FACOM TechWeek 2026"
+                loading="lazy"
+              >
+            </a>
+          </div>
+
+          <!-- FOTO 21 -->
+          <div class="col-sm-2 col-md-4 col-lg-3 mb-3">
+            <a
+              href="/assets/img/acoes/facom-techweek2026/tw2026-21.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="noticia-galeria-link"
+              aria-label="Abrir imagem 21 da FACOM TechWeek 2026 em tamanho original"
+            >
+              <img
+                src="/assets/img/acoes/facom-techweek2026/tw2026-21.jpg"
+                alt="Descrição da foto 21 da FACOM TechWeek 2026"
+                loading="lazy"
+              >
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+
+
+        </article>
+
+      </div>
+    </div>
+
+  </main>
+
+
+
+<script src="/assets/js/main.js"></script>
+
+  <!-- 3. RODAPÉ INSTITUCIONAL (FOOTER) -->
+  <footer class="footer-site">
+    <div class="footer-logo-gov">
+      <a href="https://www.gov.br" target="_blank" title="Acessar portal gov.br">
+        <img src="/assets/img/logos/gov-br.png" alt="gov.br">
+      </a>
+    </div>
+
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>O PROJETO</h4>
+        <ul>
+          <li><a href="/index.html">Início</a></li>
+          <li><a href="/pages/sobre.html">Sobre Nós</a></li>
+          <li><a href="/pages/acoes.html">Nossas Ações</a></li>
+          <li><a href="#">Contato</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>CONTEÚDO E AÇÕES</h4>
+        <ul>
+          <li><a href="/pages/eventos.html">Eventos</a></li>
+          <li><a href="/pages/material.html">Materiais</a></li>
+          <li><a href="/pages/publicacoes.html">Publicações</a></li>
+          <li><a href="/pages/premiacoes.html">Premiações</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>INSTITUCIONAL</h4>
+        <ul>
+          <li><a href="https://facom.ufu.br/" target="_blank">FACOM - UFU</a></li>
+          <li><a href="https://ufu.br/" target="_blank">Universidade Federal de Uberlândia</a></li>
+          <li><a href="https://www.gov.br/acessoainformacao/pt-br" target="_blank">Acesso à Informação</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-redes-sociais">
+        <p class="titulo-redes">REDES SOCIAIS</p>
+        <div class="redes-icones">
+          <a href="https://www.instagram.com/includegirls.ufu/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/includegirls.ufu/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+
+        </div>
+      </div>
+
+      <div class="footer-parceiros">
+        <a href="https://facom.ufu.br/" target="_blank" title="Acessar site da FACOM">
+          <img src="/assets/img/logos/facom-azul.png" alt="FACOM" style="height: 30px; margin-right: 16px;">
+        </a>
+        <a href="https://ufu.br/" target="_blank" title="Acessar portal ufu.br">
+          <img src="/assets/img/logos/ufu_blue.svg" alt="UFU" style="height: 30px;">
+        </a>
+        <a href="https://meninas.sbc.org.br/" target="_blank" title="Acessar site meninas digitais">
+          <img src="/assets/img/logos/meninasDigitaisLogo.png" alt="Meninas Digitais" style="height: 60px; margin-right: 16px;">
+        </a>
+      </div>
+    </div>
+  </footer>
+
+

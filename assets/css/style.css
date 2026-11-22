@@ -368,7 +368,7 @@ body {
   display: inline-block;
   padding: 6px 20px;
   color: #ffffff;
-  background-color: var(--include-roxo-escuro);
+  background-color: var(--include-magenta);
   border: 0px solid #493364;
   border-radius: 8px;
   font-size: 16px;
@@ -379,7 +379,7 @@ body {
 }
 
 .botao-delineado:hover {
-  background-color: var(--include-magenta);
+  background-color: var(--include-roxo-escuro);
   color: #ffffff;
   text-decoration: none !important;
 }
@@ -530,6 +530,36 @@ body {
   background-color: #ffffff;
   transform: scale(1.2);
 }
+
+.include-carousel .carousel-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  text-decoration: none !important;
+  color: inherit;
+  cursor: pointer;
+}
+
+.include-carousel .carousel-link:hover,
+.include-carousel .carousel-link:focus {
+  background-color: transparent !important;
+  background-image: none !important;
+  text-decoration: none !important;
+}
+
+.include-carousel .carousel-link img {
+  transition: transform 0.35s ease;
+}
+
+.include-carousel .carousel-link:hover img {
+  transform: scale(1.02);
+}
+
+
+
 
 /* =========================================================
    4. QUADRO: COMPOSIÇÃO FEMININA DA FACOM (GOVBR-DS CARD)
@@ -705,8 +735,8 @@ body {
 }
 
 .btn-conheca br-button::part(button) {
-  background-color: var(--include-roxo-escuro) !important;
-  border-color: var(--include-roxo-escuro) !important;
+  background-color: var(--include-magenta) !important;
+  border-color: var(--include-magenta) !important;
   border-radius: 999px !important;
   padding: 12px 36px !important;
   font-size: 18px !important;
@@ -716,8 +746,8 @@ body {
 }
 
 .btn-conheca br-button::part(button):hover {
-  background-color: var(--include-magenta) !important;
-  border-color: var(--include-magenta) !important;
+  background-color: var(--include-roxo-escuro) !important;
+  border-color: var(--include-roxo-escuro) !important;
 }
 
 /* =========================================================

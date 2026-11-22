@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sobre Nós | #include&lt;girls&gt;</title>
-
+  <title>Ações | #include&lt;girls&gt;</title>
+  <link rel="icon" type="image/png" href="../assets/img/logos-include/simbolo-rosa.png">
   <!-- Tipografia Rawline mantida apenas para os Web Components do GovBR-DS -->
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rawline:wght@400;500;600;700&display=swap">
   <!-- Font Awesome para os ícones -->
@@ -15,8 +15,10 @@
 
   <!-- 1. Estilos Globais (Header, Footer, Variáveis) -->
   <link rel="stylesheet" href="../assets/css/style.css">
-  <!-- 2. Estilo Específico desta página -->
+  <!-- 2. Estilo Específico da página Sobre -->
   <link rel="stylesheet" href="../assets/css/sobre.css">
+  <!-- 3. Estilos Específicos dos Posts da Página de Ações -->
+  <link rel="stylesheet" href="../assets/css/acoes.css">
 </head>
 <body>
 
@@ -152,14 +154,137 @@
   </div>
 
 
-
-  <main class="container-alinhamento main-sobre">
+<!-- ===================================================================
+        CONTEÚDO PRINCIPAL - PÁGINA DE AÇÕES
+       =================================================================== -->
+  <main class="container-alinhamento main-sobre main-acoes">
 
     <!-- Breadcrumb (Caminho de navegação) -->
-    <div class="breadcrumb">
-      <a href="../index.html"><i class="fas fa-home"></i></a> <span class="separador">></span> Ações
+    <nav class="breadcrumb" aria-label="Caminho de navegação">
+      <a href="../index.html" aria-label="Voltar para a página inicial"><i class="fas fa-home" aria-hidden="true"></i></a>
+      <span class="separador" aria-hidden="true">&gt;</span>
+      <span>Ações</span>
+    </nav>
+
+    <!-- Título acessível para leitores de tela (preserva o visual limpo da imagem) -->
+    <h1 class="sr-only">Ações do Projeto #include&lt;girls&gt;</h1>
+
+    <!-- =================================================================
+          GRADE DE POSTS (PADRÃO GOVBR-DS: .br-card)
+
+          COMO ADICIONAR NOVOS POSTS NO FUTURO:
+          1. Salve a foto da ação na pasta: ../assets/img/acoes/
+             (Prefira imagens horizontais, ex: 800x500px, em .jpg ou .webp).
+          2. Copie o bloco <article class="br-card post-card">...</article>
+             do modelo comentado logo abaixo.
+          3. Cole o novo <article> DENTRO de <section class="posts-grid">
+             (insira no topo da lista para que o post mais recente apareça primeiro).
+          4. Atualize:
+             - src="..." com o caminho da nova imagem;
+             - alt="..." com uma descrição curta da foto para acessibilidade;
+             - <h2 class="post-card-titulo"> com o título da ação (use &lt;girls&gt; se escrever a tag do projeto);
+             - <p class="post-card-descricao"> com o texto descritivo do post.
+         ================================================================= -->
+    <section class="posts-grid" aria-label="Publicações e ações realizadas">
+
+      <!-- ===============================================================
+            MODELO PRONTO PARA COPIAR E COLAR EM POSTS FUTUROS:
+            (Basta remover os sinais de comentário e preencher os dados)
+           ===============================================================
+
+
+  <article class="br-card post-card">
+  <a href="./CAMINHO-DA-PAGINA.html" class="post-card-link">
+    <div class="card-header post-card-media">
+      <img
+        src="../assets/img/acoes/NOME-DA-IMAGEM.jpg"
+        alt="Descrição acessível da imagem da ação"
+        loading="lazy"
+      >
     </div>
-</main>
+    <div class="card-content post-card-body">
+      <h2 class="post-card-titulo">
+        Título da Nova Ação ou Evento
+      </h2>
+      <p class="post-card-descricao">
+        Escreva aqui a descrição completa da ação, evento ou conquista do projeto.
+      </p>
+    </div>
+  </a>
+</article>
+      ================================================================ -->
+
+      <!-- POST 1: Sarau Cultural -->
+      <article class="br-card post-card">
+    <a href="./acoes-cards/sarau-cultural.html" class="post-card-link">
+    <div class="card-header post-card-media">
+      <img
+        src="../assets/img/acoes/sarau-cultural.jpg"
+        alt="Participantes reunidas durante o Sarau Cultural de integração das meninas da FACOM"
+        loading="lazy"
+      >
+    </div>
+
+    <div class="card-content post-card-body">
+      <h2 class="post-card-titulo">
+        Sarau Cultural promove integração entre meninas da FACOM
+      </h2>
+      <p class="post-card-descricao">
+        Foi uma tarde muito agradável, com karaokê, dança, poemas, muita integração e lanches gostosos para ninguém ficar de fora. Cada momento foi pensado para se conhecerem melhor, se divertir e fortalecer essa rede de mulheres na tecnologia.
+      </p>
+    </div>
+  </a>
+</article>
+
+      <!-- POST 2: FACOM TechWeek 2026 -->
+      <article class="br-card post-card">
+      <a href="./acoes-cards/facom-techweek2026.html" class="post-card-link">
+        <!-- Espaço da Imagem do Post (substitua o src pelo arquivo final na pasta assets/img/acoes/) -->
+        <div class="card-header post-card-media">
+          <img
+            src="../assets/img/acoes/facom-techweek2026-capa.png"
+            alt="Equipe do projeto #include &lt;girls&gt; reunida no palco durante a FACOM TechWeek 2026"
+            loading="lazy"
+          >
+        </div>
+
+        <!-- Espaço do Título e Descrição do Post -->
+        <div class="card-content post-card-body">
+          <h2 class="post-card-titulo">
+            #include &lt;girls&gt; participa da FACOM TechWeek 2026
+          </h2>
+          <p class="post-card-descricao">
+            Anúncio da nova identidade visual do projeto, juntamente com diversas palestras compondo o VI Meninas na Computação
+          </p>
+        </div>
+      </a>
+      </article>
+
+      <!-- POST 3: Selo ODS Educação -->
+      <article class="br-card post-card">
+        <a href="./acoes-cards/selo-ods.html" class="post-card-link">
+        <div class="card-header post-card-media">
+          <img
+            src="../assets/img/acoes/selo-ods-acoes.JPG"
+            alt="Representantes do projeto recebendo o certificado de reconhecimento do Selo ODS Educação na UFU"
+            loading="lazy"
+          >
+        </div>
+
+        <!-- Espaço do Título e Descrição do Post -->
+        <div class="card-content post-card-body">
+          <h2 class="post-card-titulo">
+            Projeto de extensão para apoiar o ensino de pensamento computacional é reconhecido com o Selo ODS Educação
+          </h2>
+          <p class="post-card-descricao">
+            O projeto de extensão “Pensamento Computacional para Alunas do Ensino Médio de Escola Pública” foi contemplado nas categorias ODS 5 (Igualdade de Gênero) e ODS 10 (Redução das Desigualdades).
+          </p>
+        </div>
+        </a>
+      </article>
+
+    </section>
+  </main>
 <script src="../assets/js/main.js"></script>
 
   <!-- 3. RODAPÉ INSTITUCIONAL (FOOTER) -->
@@ -205,8 +330,8 @@
       <div class="footer-redes-sociais">
         <p class="titulo-redes">REDES SOCIAIS</p>
         <div class="redes-icones">
-          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/includegirls.ufu/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/includegirls.ufu/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
 
         </div>
       </div>
