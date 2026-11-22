@@ -89,6 +89,8 @@ body {
   font-size: 20px;
   width: 40px;
   height: 40px;
+  min-width: 40px !important;
+  min-height: 40px !important;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -309,7 +311,7 @@ body {
   color: #4a4a4a;
   margin: 0 0 16px 0;
   text-align: left;
- 
+
 }
 
 .menu-footer-redes {
@@ -317,13 +319,12 @@ body {
   justify-content: center;
   align-items: center;
   gap: 32px;
- 
+
 
 }
 
 .menu-footer-redes a {
   color: var(--include-roxo-escuro);
-  
   font-size: 18px;
   width: 36px;
   height: 36px;
@@ -366,13 +367,15 @@ body {
 .botao-delineado {
   display: inline-block;
   padding: 6px 20px;
-  color: var(--include-roxo-escuro);
-  background-color: #ffffff;
-  border: 1px solid var(--include-roxo-escuro);
+  color: #ffffff;
+  background-color: var(--include-magenta);
+  border: 0px solid #493364;
   border-radius: 8px;
   font-size: 16px;
   text-decoration: none !important;
   transition: all 0.2s ease;
+  font-weight: 600;
+  font-family: 'Rawline', Arial, sans-serif;
 }
 
 .botao-delineado:hover {
@@ -527,6 +530,36 @@ body {
   background-color: #ffffff;
   transform: scale(1.2);
 }
+
+.include-carousel .carousel-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  text-decoration: none !important;
+  color: inherit;
+  cursor: pointer;
+}
+
+.include-carousel .carousel-link:hover,
+.include-carousel .carousel-link:focus {
+  background-color: transparent !important;
+  background-image: none !important;
+  text-decoration: none !important;
+}
+
+.include-carousel .carousel-link img {
+  transition: transform 0.35s ease;
+}
+
+.include-carousel .carousel-link:hover img {
+  transform: scale(1.02);
+}
+
+
+
 
 /* =========================================================
    4. QUADRO: COMPOSIÇÃO FEMININA DA FACOM (GOVBR-DS CARD)
@@ -702,8 +735,8 @@ body {
 }
 
 .btn-conheca br-button::part(button) {
-  background-color: var(--include-roxo-escuro) !important;
-  border-color: var(--include-roxo-escuro) !important;
+  background-color: var(--include-magenta) !important;
+  border-color: var(--include-magenta) !important;
   border-radius: 999px !important;
   padding: 12px 36px !important;
   font-size: 18px !important;
@@ -713,8 +746,8 @@ body {
 }
 
 .btn-conheca br-button::part(button):hover {
-  background-color: var(--include-magenta) !important;
-  border-color: var(--include-magenta) !important;
+  background-color: var(--include-roxo-escuro) !important;
+  border-color: var(--include-roxo-escuro) !important;
 }
 
 /* =========================================================
@@ -831,7 +864,8 @@ body {
 }
 
 .redes-icones a:hover {
-  opacity: 0.8;
+  opacity: 1;
+  background-color: var(--include-rosa-claro);
 }
 
 /* Remove efeito hover onde é desnecessário */

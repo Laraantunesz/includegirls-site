@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ações | #include&lt;girls&gt;</title>
+  <link rel="icon" type="image/png" href="../assets/img/logos-include/simbolo-rosa.png">
+  <!-- Tipografia Rawline mantida apenas para os Web Components do GovBR-DS -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rawline:wght@400;500;600;700&display=swap">
+  <!-- Font Awesome para os ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+  <!-- CSS Base do GovBR-DS -->
+  <link rel="stylesheet" href="./node_modules/@govbr-ds/core/dist/core.min.css">
+
+  <!-- 1. Estilos Globais (Header, Footer, Variáveis) -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <!-- 2. Estilo Específico da página Sobre -->
+  <link rel="stylesheet" href="../assets/css/sobre.css">
+  <!-- 3. Estilos Específicos dos Posts da Página de Ações -->
+  <link rel="stylesheet" href="../assets/css/acoes.css">
+</head>
+<body>
+
+  <!-- 1. BARRA BRASIL (GOV.BR) -->
+  <header class="barra-brasil">
+    <div class="logo-gov">
+      <a href="https://www.gov.br" target="_blank" title="Acessar portal gov.br">
+        <img src="../assets/img/logos/gov-br.png" alt="gov.br" style="height: 24px;">
+      </a>
+    </div>
+    <nav class="links-gov" aria-label="Acesso rápido gov.br">
+      <a href="https://www.gov.br/pt-br/orgaos-do-governo" target="_blank">ÓRGÃOS DO GOVERNO</a>
+      <span class="separador">|</span>
+      <a href="https://www.gov.br/acessoainformacao/pt-br" target="_blank">ACESSO À INFORMAÇÃO</a>
+      <span class="separador">|</span>
+      <a href="https://www.gov.br/governodigital/pt-br/legislacao" target="_blank">LEGISLAÇÃO</a>
+    </nav>
+  </header>
+
+  <!-- ===================================================================
+        CABEÇALHO + MENU LATERAL
+       =================================================================== -->
+  <div class="header-container">
+    <div class="header-left">
+      <button
+        type="button"
+        class="br-button circle small btn-menu-trigger"
+        id="btn-abrir-menu"
+        aria-label="Abrir menu principal"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+      >
+        <i class="fas fa-bars" aria-hidden="true"></i>
+      </button>
+
+      <div class="header-logo">
+        <a href="../index.html">
+          <img src="../assets/img/logos-include/include-completo-roxo.svg" alt="Logotipo Oficial do Projeto Include Girls" style="height: 48px;">
+        </a>
+      </div>
+    </div>
+
+    <!-- Controles de Acessibilidade -->
+    <div class="header-actions">
+      <div class="acessibilidade-titulo">Acessibilidade</div>
+      <div class="acessibilidade-botoes">
+        <button type="button" class="br-button circle small" aria-label="Diminuir fonte">A-</button>
+        <button type="button" class="br-button circle small" aria-label="Fonte normal">A</button>
+        <button type="button" class="br-button circle small" aria-label="Aumentar fonte">A+</button>
+        <button type="button" class="br-button circle small icone-contraste" aria-label="Alto contraste">
+          <i class="fas fa-adjust" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MENU LATERAL ESQUERDO -->
+  <div class="br-menu include-menu" id="main-navigation" aria-hidden="true">
+    <div class="menu-scrim" id="menu-scrim"></div>
+
+    <div class="menu-panel" role="dialog" aria-modal="true" aria-label="Menu de navegação principal">
+      <div>
+        <div class="menu-header">
+          <div class="menu-header-top">
+            <div class="menu-logo-box">
+              <img src="../assets/img/logos-include/include-completo-roxo.svg" alt="Logo #include<girls>">
+            </div>
+            <button type="button" class="menu-close-btn" id="btn-fechar-menu" aria-label="Fechar menu">
+              <i class="fas fa-times" aria-hidden="true"></i>
+            </button>
+          </div>
+
+          <div class="menu-instituicao">
+            <span class="titulo-ufu">Universidade Federal de Uberlândia</span>
+            <span class="subtitulo-facom">Faculdade de Computação</span>
+          </div>
+        </div>
+
+        <nav class="menu-body" aria-label="Menu lateral">
+          <ul class="menu-lista">
+            <li>
+              <a class="menu-item" href="../../index.html">
+                <span class="icon"><i class="fas fa-home" aria-hidden="true"></i></span>
+                <span class="content">Início</span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="./acoes.html">
+                <span class="icon"><i class="fas fa-female" aria-hidden="true"></i></span>
+                <span class="content">Ações</span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="./publicacoes.html">
+                <span class="icon"><i class="fas fa-file-alt" aria-hidden="true"></i></span>
+                <span class="content">Publicações</span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="./premiacoes.html">
+                <span class="icon"><i class="fas fa-trophy" aria-hidden="true"></i></span>
+                <span class="content">Premiações</span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="./material.html">
+                <span class="icon"><i class="fas fa-folder" aria-hidden="true"></i></span>
+                <span class="content">Material</span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="./sobre.html">
+                <span class="icon"><i class="fas fa-info-circle" aria-hidden="true"></i></span>
+                <span class="content">Sobre</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="menu-footer">
+        <p class="menu-footer-titulo">Redes Sociais</p>
+        <div class="menu-footer-redes">
+          <a href="https://www.instagram.com/includegirls.ufu/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <i class="fab fa-instagram" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.facebook.com/includegirls.ufu/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <i class="fab fa-facebook-f" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+<!-- ===================================================================
+        CONTEÚDO PRINCIPAL - PÁGINA DE AÇÕES
+       =================================================================== -->
+  <main class="container-alinhamento main-sobre main-acoes">
+
+    <!-- Breadcrumb (Caminho de navegação) -->
+    <nav class="breadcrumb" aria-label="Caminho de navegação">
+      <a href="../index.html" aria-label="Voltar para a página inicial"><i class="fas fa-home" aria-hidden="true"></i></a>
+      <span class="separador" aria-hidden="true">&gt;</span>
+      <span>Ações</span>
+    </nav>
+
+    <!-- Título acessível para leitores de tela (preserva o visual limpo da imagem) -->
+    <h1 class="sr-only">Ações do Projeto #include&lt;girls&gt;</h1>
+
+    <!-- =================================================================
+          GRADE DE POSTS (PADRÃO GOVBR-DS: .br-card)
+
+          COMO ADICIONAR NOVOS POSTS NO FUTURO:
+          1. Salve a foto da ação na pasta: ../assets/img/acoes/
+             (Prefira imagens horizontais, ex: 800x500px, em .jpg ou .webp).
+          2. Copie o bloco <article class="br-card post-card">...</article>
+             do modelo comentado logo abaixo.
+          3. Cole o novo <article> DENTRO de <section class="posts-grid">
+             (insira no topo da lista para que o post mais recente apareça primeiro).
+          4. Atualize:
+             - src="..." com o caminho da nova imagem;
+             - alt="..." com uma descrição curta da foto para acessibilidade;
+             - <h2 class="post-card-titulo"> com o título da ação (use &lt;girls&gt; se escrever a tag do projeto);
+             - <p class="post-card-descricao"> com o texto descritivo do post.
+         ================================================================= -->
+    <section class="posts-grid" aria-label="Publicações e ações realizadas">
+
+      <!-- ===============================================================
+            MODELO PRONTO PARA COPIAR E COLAR EM POSTS FUTUROS:
+            (Basta remover os sinais de comentário e preencher os dados)
+           ===============================================================
+
+
+  <article class="br-card post-card">
+  <a href="./CAMINHO-DA-PAGINA.html" class="post-card-link">
+    <div class="card-header post-card-media">
+      <img
+        src="../assets/img/acoes/NOME-DA-IMAGEM.jpg"
+        alt="Descrição acessível da imagem da ação"
+        loading="lazy"
+      >
+    </div>
+    <div class="card-content post-card-body">
+      <h2 class="post-card-titulo">
+        Título da Nova Ação ou Evento
+      </h2>
+      <p class="post-card-descricao">
+        Escreva aqui a descrição completa da ação, evento ou conquista do projeto.
+      </p>
+    </div>
+  </a>
+</article>
+      ================================================================ -->
+
+      <!-- POST 1: Sarau Cultural -->
+      <article class="br-card post-card">
+    <a href="./acoes-cards/sarau-cultural.html" class="post-card-link">
+    <div class="card-header post-card-media">
+      <img
+        src="../assets/img/acoes/sarau-cultural.jpg"
+        alt="Participantes reunidas durante o Sarau Cultural de integração das meninas da FACOM"
+        loading="lazy"
+      >
+    </div>
+
+    <div class="card-content post-card-body">
+      <h2 class="post-card-titulo">
+        Sarau Cultural promove integração entre meninas da FACOM
+      </h2>
+      <p class="post-card-descricao">
+        Foi uma tarde muito agradável, com karaokê, dança, poemas, muita integração e lanches gostosos para ninguém ficar de fora. Cada momento foi pensado para se conhecerem melhor, se divertir e fortalecer essa rede de mulheres na tecnologia.
+      </p>
+    </div>
+  </a>
+</article>
+
+      <!-- POST 2: FACOM TechWeek 2026 -->
+      <article class="br-card post-card">
+      <a href="./acoes-cards/facom-techweek2026.html" class="post-card-link">
+        <!-- Espaço da Imagem do Post (substitua o src pelo arquivo final na pasta assets/img/acoes/) -->
+        <div class="card-header post-card-media">
+          <img
+            src="../assets/img/acoes/facom-techweek2026-capa.png"
+            alt="Equipe do projeto #include &lt;girls&gt; reunida no palco durante a FACOM TechWeek 2026"
+            loading="lazy"
+          >
+        </div>
+
+        <!-- Espaço do Título e Descrição do Post -->
+        <div class="card-content post-card-body">
+          <h2 class="post-card-titulo">
+            #include &lt;girls&gt; participa da FACOM TechWeek 2026
+          </h2>
+          <p class="post-card-descricao">
+            Anúncio da nova identidade visual do projeto, juntamente com diversas palestras compondo o VI Meninas na Computação
+          </p>
+        </div>
+      </a>
+      </article>
+
+      <!-- POST 3: Selo ODS Educação -->
+      <article class="br-card post-card">
+        <a href="./acoes-cards/selo-ods.html" class="post-card-link">
+        <div class="card-header post-card-media">
+          <img
+            src="../assets/img/acoes/selo-ods-acoes.JPG"
+            alt="Representantes do projeto recebendo o certificado de reconhecimento do Selo ODS Educação na UFU"
+            loading="lazy"
+          >
+        </div>
+
+        <!-- Espaço do Título e Descrição do Post -->
+        <div class="card-content post-card-body">
+          <h2 class="post-card-titulo">
+            Projeto de extensão para apoiar o ensino de pensamento computacional é reconhecido com o Selo ODS Educação
+          </h2>
+          <p class="post-card-descricao">
+            O projeto de extensão “Pensamento Computacional para Alunas do Ensino Médio de Escola Pública” foi contemplado nas categorias ODS 5 (Igualdade de Gênero) e ODS 10 (Redução das Desigualdades).
+          </p>
+        </div>
+        </a>
+      </article>
+
+    </section>
+  </main>
+<script src="../assets/js/main.js"></script>
+
+  <!-- 3. RODAPÉ INSTITUCIONAL (FOOTER) -->
+  <footer class="footer-site">
+    <div class="footer-logo-gov">
+      <a href="https://www.gov.br" target="_blank" title="Acessar portal gov.br">
+        <img src="../assets/img/logos/gov-br.png" alt="gov.br">
+      </a>
+    </div>
+
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>O PROJETO</h4>
+        <ul>
+          <li><a href="../index.html">Início</a></li>
+          <li><a href="../pages/sobre.html">Sobre Nós</a></li>
+          <li><a href="../pages/acoes.html">Nossas Ações</a></li>
+          <li><a href="#">Contato</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>CONTEÚDO E AÇÕES</h4>
+        <ul>
+          <li><a href="../pages/eventos.html">Eventos</a></li>
+          <li><a href="../pages/material.html">Materiais</a></li>
+          <li><a href="../pages/publicacoes.html">Publicações</a></li>
+          <li><a href="../pages/premiacoes.html">Premiações</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>INSTITUCIONAL</h4>
+        <ul>
+          <li><a href="https://facom.ufu.br/" target="_blank">FACOM - UFU</a></li>
+          <li><a href="https://ufu.br/" target="_blank">Universidade Federal de Uberlândia</a></li>
+          <li><a href="https://www.gov.br/acessoainformacao/pt-br" target="_blank">Acesso à Informação</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-redes-sociais">
+        <p class="titulo-redes">REDES SOCIAIS</p>
+        <div class="redes-icones">
+          <a href="https://www.instagram.com/includegirls.ufu/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/includegirls.ufu/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+
+        </div>
+      </div>
+
+      <div class="footer-parceiros">
+        <a href="https://facom.ufu.br/" target="_blank" title="Acessar site da FACOM">
+          <img src="../assets/img/logos/facom-azul.png" alt="FACOM" style="height: 30px; margin-right: 16px;">
+        </a>
+        <a href="https://ufu.br/" target="_blank" title="Acessar portal ufu.br">
+          <img src="../assets/img/logos/ufu_blue.svg" alt="UFU" style="height: 30px;">
+        </a>
+        <a href="https://meninas.sbc.org.br/" target="_blank" title="Acessar site meninas digitais">
+          <img src="../assets/img/logos/meninasDigitaisLogo.png" alt="Meninas Digitais" style="height: 60px; margin-right: 16px;">
+        </a>
+      </div>
+    </div>
+  </footer>
+
+

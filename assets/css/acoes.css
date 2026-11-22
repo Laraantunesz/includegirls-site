@@ -1,0 +1,320 @@
+/* Alinha o breadcrumb e a grade de cards com a largura padrão do rodapé (1100px) */
+.container-alinhamento.main-acoes {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 32px 64px 32px;
+}
+
+/* Utilitário de acessibilidade para títulos ocultos visualmente */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ======================================================= */
+/* GRADE DE POSTS (3 COLUNAS NO DESKTOP)                   */
+/* ======================================================= */
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  align-items: stretch;
+}
+
+/* ======================================================= */
+/* CARD INDIVIDUAL DE POST (EXTENSÃO DO .br-card)          */
+/* ======================================================= */
+.br-card.post-card {
+  background-color: var(--surface-card-bg);
+  border: 1px solid var(--surface-card-border);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px var(--include-laranja);
+  overflow: hidden; /* Garante que a imagem siga o arredondamento superior do card */
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  margin: 0; /* Remove margem inferior padrão do GovBR-DS .br-card */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.br-card.post-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px var(--include-magenta);
+}
+
+/* Cabeçalho do Card: Imagem ocupando toda a largura superior */
+.br-card.post-card .card-header.post-card-media {
+  padding: 0;
+  margin: 0;
+  border-bottom: none;
+  background-color: var(--interactive-light);
+  width: 100%;
+  height: 190px; /* Altura fixa padronizada para manter todos os cards alinhados */
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.br-card.post-card .card-header.post-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ajusta fotos de diferentes proporções sem distorcer */
+  object-position: center;
+  display: block;
+}
+
+/* Corpo do Card: Título e Descrição */
+.br-card.post-card .card-content.post-card-body {
+  padding: 24px 22px 28px 22px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  text-align: left;
+  font-family: Rawline, Arial, Helvetica, sans-serif;
+}
+
+/* Título do Post */
+.post-card-titulo {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--include-roxo-escuro);
+  margin: 0 0 14px 0;
+}
+
+/* Descrição do Post */
+.post-card-descricao {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #555555;
+  margin: 0;
+}
+
+/* Link que torna toda a área do card clicável */
+.post-card-link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  cursor: pointer;
+  text-decoration: none !important;
+  color: inherit !important;
+  background-image: none !important; /* Remove o efeito de hover padrão do GovBR-DS */
+  background-color: transparent !important;
+}
+
+.post-card-link:hover,
+.post-card-link:focus {
+  text-decoration: none !important;
+  color: inherit !important;
+  background-image: none !important;
+  background-color: transparent !important;
+}
+
+/* Destaca o título com a cor principal do projeto ao interagir com o card */
+.br-card.post-card:hover .post-card-titulo,
+.post-card-link:focus-visible .post-card-titulo {
+  color: var(--include-roxo-escuro);
+  transition: color 0.2s ease;
+}
+
+/* Borda de foco acessível para navegação por teclado */
+.post-card-link:focus-visible {
+  outline: 3px solid var(--include-roxo-escuro);
+  outline-offset: -3px;
+  border-radius: 12px;
+}
+
+
+/* ======================================================= */
+/* 2. PÁGINA INTERNA: DETALHE DA NOTÍCIA / AÇÃO            */
+/* ======================================================= */
+.noticia-artigo {
+  width: 75%;
+  margin: 0 auto;
+  text-align: left;
+  font-family: var(--font-family-base);
+}
+
+/* Título principal acima da foto */
+.noticia-titulo {
+  font-family: var(--font-family-base);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--include-roxo-escuro);
+  margin: 0 0 20px 0;
+}
+
+/* Contêiner e imagem principal */
+.noticia-figura {
+  margin: 0;
+  width: 100%;
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: var(--interactive-light);
+  box-shadow: 0 4px 12px var(--include-magenta);
+  transition: box-shadow 0.2s ease;
+}
+
+.noticia-imagem {
+  width: 100%;
+  max-height: 540px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Barra divisória horizontal entre a foto e o texto (GovBR-DS br-divider) */
+.br-divider.noticia-divisor {
+  border: 0;
+  border-top: none;
+  height: 4px;
+  background-color: var(--include-magenta);
+  border-radius: 2px;
+  margin: 32px 0;
+  opacity: 1;
+}
+
+/* Subtítulo abaixo da linha divisória */
+.noticia-subtitulo {
+  font-family: var(--font-family-base);
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--include-roxo-escuro);
+  margin: 0 0 18px 0;
+}
+
+/* Corpo do texto principal da notícia */
+.noticia-texto {
+  font-family: var(--font-family-base);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.65;
+  color: #4a4a4a;
+}
+
+.noticia-texto p {
+  margin: 0 0 22px 0;
+}
+
+.noticia-texto p:last-child {
+  margin-bottom: 0;
+}
+
+.noticia-texto strong {
+  font-weight: 700;
+  color: #333333;
+}
+
+.noticia-texto em {
+  font-style: italic;
+}
+
+
+/* ======================================================= */
+/* GALERIA DE FOTOS NO FINAL DA NOTÍCIA (4 COLUNAS)        */
+/* ======================================================= */
+.noticia-galeria {
+  margin-top: 28px;
+  max-width: 760px;
+}
+
+.noticia-galeria-chamada {
+  font-family: var(--font-family-base);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #4a4a4a;
+  margin: 0 0 20px 0;
+}
+
+.noticia-galeria-link {
+  display: block;
+  width: 100%;
+  height: 155px;
+  overflow: hidden;
+  background-color: var(--interactive-light);
+  text-decoration: none !important;
+  background-image: none !important; /* Remove o efeito de hover padrão do GovBR-DS */
+  transition: box-shadow 0.2s ease;
+}
+
+.noticia-galeria-link img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.noticia-galeria-link:hover,
+.noticia-galeria-link:focus {
+  text-decoration: none !important;
+  background-image: none !important;
+  box-shadow: 0 4px 12px rgba(var(--interactive-rgb), 0.25);
+}
+
+.noticia-galeria-link:hover img {
+  transform: scale(1.03);
+}
+
+.noticia-galeria-link:focus-visible {
+  outline: 3px solid var(--include-roxo-escuro);
+  outline-offset: 2px;
+}
+
+@media (max-width: 768px) {
+  .noticia-galeria-link {
+    height: 140px;
+  }
+}
+
+
+.noticia-meta {
+  font-family: var(--font-family-base);
+  font-size: 14px;
+  font-weight: 500;
+  color: #666666;
+  margin: 0 0 22px 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.noticia-meta i {
+  color: var(--include-roxo-escuro);
+  font-size: 13px;
+}
+/* ======================================================= */
+/* RESPONSIVIDADE (TABLET E CELULAR)                       */
+/* ======================================================= */
+@media (max-width: 992px) {
+  .posts-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .container-alinhamento.main-acoes {
+    padding: 28px 16px 48px 16px;
+  }
+
+  .posts-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .br-card.post-card .card-header.post-card-media {
+    height: 200px;
+  }
+}
