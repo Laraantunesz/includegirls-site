@@ -4,7 +4,27 @@
   margin: 0 auto;
   padding: 40px 32px 64px 32px;
 }
+h1.titulo-destaque {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin: 32px auto 32px auto;
+  color: #493364;
+  font-family: 'Arial', sans-serif;
+  font-size: 32px;
+  font-weight: bold;
+ 
+}
 
+h1.titulo-destaque::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color: #493364;
+  margin: 12px auto 0;
+  border-radius: 2px;
+}
 /* Utilitário de acessibilidade para títulos ocultos visualmente */
 .sr-only {
   position: absolute;
