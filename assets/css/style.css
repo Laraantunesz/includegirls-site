@@ -878,6 +878,20 @@ body {
   background-image: none !important;
   background-color: transparent !important;
 }
+.breadcrumb a,
+.breadcrumb a:hover,
+.breadcrumb a:focus,
+.breadcrumb a:active {
+  background-color: transparent !important;
+  background-image: none !important;
+  text-decoration: none;
+}
+
+/* define a cor do ícone da casinha ao passar o mouse (ex: rosa do projeto) */
+.breadcrumb a:hover,
+.breadcrumb a:hover i {
+  color:var(--include-magenta); 
+}
 
 /* Responsividade */
 @media (max-width: 768px) {

@@ -1,0 +1,233 @@
+/* ======================================================= */
+/* PÁGINA: PUBLICAÇÕES & PÔSTERES                          */
+/* ======================================================= */
+
+.titulo-destaque {
+  color: #493364; /* Roxo principal do projeto */
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 24px;
+  position: relative;
+  display: inline-block;
+}
+
+/* Cria o sublinhado centralizado sob o título principal */
+.titulo-destaque::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background-color: #493364;
+}
+.main-publicacoes {
+  padding: 40px 32px 64px 32px;
+  font-family: 'Arial', sans-serif;
+}
+
+.intro-publicacoes {
+  text-align: center;
+  margin-bottom: 32px;
+  margin-top: 32px;
+}
+
+/* Botões de Filtro por Ano */
+.filtros-ano {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.btn-filtro {
+  background-color: #ffffff;
+  color:var(--include-roxo-escuro);
+  border: 2px solid var(--include-roxo-escuro);
+  border-radius: 50px;
+  padding: 8px 24px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-filtro:hover {
+  background: color #f3eff8;;
+}
+
+.btn-filtro.ativo {
+  background-color: var(--include-roxo-escuro);
+  color: #ffffff;
+}
+
+/* Lista e Cards Horizontais */
+.lista-publicacoes {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.card-publicacao {
+  display: flex;
+  gap: 28px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: 0 4px 12px var(--include-roxo-escuro);
+  border: 1px solid #eeeeee;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-publicacao:hover {
+transform: translateY(-3px);
+  box-shadow: 0 8px 20px var(--include-magenta);
+}
+
+/* Classe usada pelo JS para esconder cards filtrados */
+.card-publicacao.oculto {
+  display: none;
+}
+
+/* Coluna Esquerda: Pôster */
+.pub-poster {
+  flex: 0 0 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding-right: 24px;
+  border-right: 1px solid #eeeeee;
+}
+
+.badge-evento {
+  background-color:var(--include-magenta);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 14px;
+  border-radius: 50px;
+  letter-spacing: 0.3px;
+}
+
+.pub-poster a {
+  display: block;
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #e0e0e0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pub-poster a:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(73, 51, 100, 0.18);
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+.pub-poster img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Coluna Direita: Texto e Botões */
+.pub-conteudo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.pub-conteudo h2 {
+  color: #222222;
+  font-size: 20px;
+  line-height: 1.35;
+  margin: 0 0 12px 0;
+}
+
+.pub-autores {
+  font-size: 12.5px;
+  color: #444444;
+  line-height: 1.45;
+  margin: 0 0 10px 0;
+}
+
+.pub-referencia {
+  font-size: 12px;
+  color: #666666;
+  line-height: 1.45;
+  margin: 0 0 20px 0;
+}
+
+/* Botões de Ação (PDF e DOI) */
+.pub-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.btn-pub-primario,
+.btn-pub-secundario {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.btn-pub-primario {
+  background-color:var(--include-roxo-escuro);
+  color: #ffffff;
+  border: 2px solid var(--include-roxo-escuro);
+}
+
+.btn-pub-primario:hover {
+  background-color: var(--include-roxo-escuro) !important;
+  border-color: var(--include-roxo-escuro);
+  color: #ffffff !important;
+  background-image: none !important;
+}
+
+.btn-pub-secundario {
+  background-color:var(--include-magenta);
+  color: #ffffff;
+  border: 2px solid var(--include-magenta);
+}
+
+.btn-pub-secundario:hover {
+  background-color: var(--include-magenta) !important;
+  color: #ffffff !important;
+  background-image: none !important;
+}
+
+/* Responsividade para Celulares e Tablets */
+@media (max-width: 768px) {
+  .card-publicacao {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .pub-poster {
+    flex: none;
+    width: 100%;
+    padding-right: 0;
+    padding-bottom: 16px;
+    border-right: none;
+    border-bottom: 1px solid #eeeeee;
+  }
+
+  .pub-poster a {
+    max-width: 220px;
+  }
+}
