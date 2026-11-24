@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Equipe | #include&lt;girls&gt;</title>
+  <link rel="icon" type="image/png" href="../assets/img/logos-include/simbolo-rosa.png">
+  <!-- Tipografia Rawline mantida para os componentes do GovBR-DS -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rawline:wght@400;500;600;700&display=swap">
+  <!-- Font Awesome para os ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+  <!-- CSS Base do GovBR-DS -->
+  <link rel="stylesheet" href="../node_modules/@govbr-ds/core/dist/core.min.css">
+
+  <!-- 1. Estilos Globais (Header, Footer, Variáveis) -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <!-- 2. Estilo Específico da página Sobre (Breadcrumb e base tipográfica) -->
+  <link rel="stylesheet" href="../assets/css/sobre.css">
+  <!-- 3. Estilos Específicos da Página de Equipe -->
+  <link rel="stylesheet" href="../assets/css/equipe.css">
+</head>
+<body>
+
+  <!-- 1. BARRA BRASIL (GOV.BR) -->
+  <header class="barra-brasil">
+    <div class="logo-gov">
+      <a href="https://www.gov.br" target="_blank" title="Acessar portal gov.br">
+        <img src="../assets/img/logos/gov-br.png" alt="gov.br" style="height: 24px;">
+      </a>
+    </div>
+    <nav class="links-gov" aria-label="Acesso rápido gov.br">
+      <a href="https://www.gov.br/pt-br/orgaos-do-governo" target="_blank">ÓRGÃOS DO GOVERNO</a>
+      <span class="separador">|</span>
+      <a href="https://www.gov.br/acessoainformacao/pt-br" target="_blank">ACESSO À INFORMAÇÃO</a>
+      <span class="separador">|</span>
+      <a href="https://www.gov.br/governodigital/pt-br/legislacao" target="_blank">LEGISLAÇÃO</a>
+    </nav>
+  </header>
+
+  <!-- ===================================================================
+        CABEÇALHO + MENU LATERAL
+       =================================================================== -->
+  <div class="header-container">
+    <div class="header-left">
+      <button
+        type="button"
+        class="br-button circle small btn-menu-trigger"
+        id="btn-abrir-menu"
+        aria-label="Abrir menu principal"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+      >
+        <i class="fas fa-bars" aria-hidden="true"></i>
+      </button>
+
+      <div class="header-logo">
+        <a href="../index.html">
+          <img src="../assets/img/logos-include/include-completo-roxo.svg" alt="Logotipo Oficial do Projeto Include Girls" style="height: 48px;">
+        </a>
+      </div>
+    </div>
+
+    <!-- Controles de Acessibilidade -->
+    <div class="header-actions">
+      <div class="acessibilidade-titulo">Acessibilidade</div>
+      <div class="acessibilidade-botoes">
+        <button type="button" class="br-button circle small" aria-label="Diminuir fonte">A-</button>
+        <button type="button" class="br-button circle small" aria-label="Fonte normal">A</button>
+        <button type="button" class="br-button circle small" aria-label="Aumentar fonte">A+</button>
+        <button type="button" class="br-button circle small icone-contraste" aria-label="Alto contraste">
+          <i class="fas fa-adjust" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MENU LATERAL ESQUERDO -->
+  <div class="br-menu include-menu" id="main-navigation" aria-hidden="true">
+    <div class="menu-scrim" id="menu-scrim"></div>
+
+    <div class="menu-panel" role="dialog" aria-modal="true" aria-label="Menu de navegação principal">
+      <div>
+        <div class="menu-header">
+          <div class="menu-header-top">
+            <div class="menu-logo-box">
+              <img src="../assets/img/logos-include/include-completo-roxo.svg" alt="Logo #include<girls>">
+            </div>
+            <button type="button" class="menu-close-btn" id="btn-fechar-menu" aria-label="Fechar menu">
+              <i class="fas fa-times" aria-hidden="true"></i>
+            </button>
+          </div>
+
+          <div class="menu-instituicao">
+            <span class="titulo-ufu">Universidade Federal de Uberlândia</span>
+            <span class="subtitulo-facom">Faculdade de Computação</span>
+          </div>
+        </div>
+
+        <nav class="menu-body" aria-label="Menu lateral">
+          <ul class="menu-lista">
+            <li>
+              <a class="menu-item" href="../index.html">
+                <span class="icon"><i class="fas fa-home" aria-hidden="true"></i></span>
+                <span class="content">Início</span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="./acoes.html">
+                <span class="icon"><i class="fas fa-female" aria-hidden="true"></i></span>
+                <span class="content">Ações</span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="./publicacoes.html">
+                <span class="icon"><i class="fas fa-file-alt" aria-hidden="true"></i></span>
+                <span class="content">Publicações</span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="./premiacoes.html">
+                <span class="icon"><i class="fas fa-trophy" aria-hidden="true"></i></span>
+                <span class="content">Premiações</span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="./material.html">
+                <span class="icon"><i class="fas fa-folder" aria-hidden="true"></i></span>
+                <span class="content">Material</span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="./sobre.html">
+                <span class="icon"><i class="fas fa-info-circle" aria-hidden="true"></i></span>
+                <span class="content">Sobre</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="menu-footer">
+        <p class="menu-footer-titulo">Redes Sociais</p>
+        <div class="menu-footer-redes">
+          <a href="https://www.instagram.com/includegirls.ufu/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <i class="fab fa-instagram" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.facebook.com/includegirls.ufu/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <i class="fab fa-facebook-f" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================
+        CONTEÚDO PRINCIPAL - PÁGINA DE EQUIPE
+       =================================================================== -->
+  <main class="container-alinhamento main-sobre main-equipe">
+
+    <!-- Breadcrumb (Caminho de navegação) -->
+    <nav class="breadcrumb" aria-label="Caminho de navegação">
+      <a href="../index.html" aria-label="Voltar para a página inicial">
+        <i class="fas fa-home" aria-hidden="true"></i>
+      </a>
+      <span class="separador" aria-hidden="true">&gt;</span>
+      <a href="./sobre.html">Sobre nós</a>
+      <span class="separador" aria-hidden="true">&gt;</span>
+      <span>Equipe</span>
+    </nav>
+
+    <!-- =================================================================
+          SEÇÃO 1: IN MEMORIAM (PADRÃO GOVBR-DS: .br-card)
+
+          COMO ADICIONAR NOVAS HOMENAGENS NA SEÇÃO "IN MEMORIAM" (PADRÃO GOVBR-DS):
+          1. Salve a foto (se houver) em ../assets/img/equipe/ (ex: nome-homenageada.jpg).
+          2. Copie um bloco <article class="br-card in-memoriam-card">...</article>
+             dentro de <section class="in-memoriam-section">.
+          3. No círculo (.in-memoriam-avatar), mantenha o fundo roxo ou insira
+             <img src="../assets/img/equipe/ARQUIVO.jpg" alt="Foto de NOME"> com
+             object-fit: cover e border-radius: 50%.
+          4. Atualize o <h2> (.in-memoriam-nome), o parágrafo de homenagem
+             (.in-memoriam-texto) e a data em .in-memoriam-data.
+         ================================================================= -->
+    <section class="in-memoriam-section" aria-labelledby="titulo-in-memoriam">
+      <h1 id="titulo-in-memoriam" class="in-memoriam-titulo">In Memoriam</h1>
+
+      <article class="br-card in-memoriam-card">
+        <div class="in-memoriam-layout">
+          <div class="in-memoriam-midia">
+            <div class="in-memoriam-avatar">
+  <img
+    src="../assets/img/equipe/fotoGina.jpg.jpeg"
+    alt="Retrato da Professora Gina Maira Barbosa de Oliveira"
+  >
+</div>
+            <span class="in-memoriam-data">Data</span>
+          </div>
+
+          <div class="card-content in-memoriam-conteudo">
+            <h2 class="in-memoriam-nome">Gina Maira Barbosa de Oliveira</h2>
+            <p class="in-memoriam-texto">
+              Dedicamos esta seção para homenagear a Professora da Faculdade de Computação Gina Maira, fundadora e idealizadora do projeto #include&lt;girls&gt;. Agradecemos e celebramos todo o seu apoio que permitiu o ingresso e permanência de muitas mulheres na computação.
+            </p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- =================================================================
+          SEÇÃO 2: ABAS DE INTEGRANTES (PADRÃO GOVBR-DS: .br-tab)
+
+          COMO ADICIONAR NOVOS INTEGRANTES NAS DUAS SEÇÕES (PADRÃO GOVBR-DS):
+          - Seção "Equipe Atual" (#panel-equipe-atual) e
+          - Seção "Membros Anteriores" (#panel-membros-anteriores).
+
+          Passos para adicionar um novo integrante em qualquer uma das duas abas:
+          1. (Opcional) Salve a foto em ../assets/img/equipe/ e substitua o ícone
+             <i class="far fa-user"></i> por <img src="../assets/img/equipe/FOTO.jpg"
+             alt="Foto de NOME" class="integrante-foto">.
+          2. Copie um bloco <article class="br-card integrante-card">...</article>.
+          3. Cole dentro da <div class="equipe-grid"> da aba correspondente:
+             - Em #panel-equipe-atual para integrantes da Equipe Atual;
+             - Em #panel-membros-anteriores para Membros Anteriores.
+          4. Atualize o nome em <h3 class="integrante-nome"> e o cargo em
+             <p class="integrante-cargo"> (mantendo a estrutura .br-card do GovBR-DS).
+         ================================================================= -->
+    <section class="equipe-tabs-section" aria-label="Integrantes da equipe">
+      <div class="br-tab equipe-br-tab" data-sync="true">
+        <!-- Navegação das Abas (Padrão GovBR-DS) -->
+        <div class="tab-nav">
+          <ul role="tablist" aria-label="Categorias da equipe">
+            <li class="tab-item active" role="presentation">
+              <button
+                type="button"
+                role="tab"
+                id="tab-equipe-atual"
+                aria-controls="panel-equipe-atual"
+                aria-selected="true"
+                data-panel="panel-equipe-atual"
+              >
+                <span class="name">Equipe Atual</span>
+              </button>
+            </li>
+            <li class="tab-item" role="presentation">
+              <button
+                type="button"
+                role="tab"
+                id="tab-membros-anteriores"
+                aria-controls="panel-membros-anteriores"
+                aria-selected="false"
+                data-panel="panel-membros-anteriores"
+              >
+                <span class="name">Membros Anteriores</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Conteúdo das Abas (Padrão GovBR-DS) -->
+        <div class="tab-content">
+
+          <!-- ABA 1: EQUIPE ATUAL (3 CAIXAS NA GRID) -->
+          <div
+            class="tab-panel active"
+            id="panel-equipe-atual"
+            role="tabpanel"
+            aria-labelledby="tab-equipe-atual"
+          >
+            <div class="equipe-grid">
+
+              <!-- Integrante 1 (Equipe Atual) -->
+              <article class="br-card integrante-card">
+                <div class="card-content integrante-conteudo">
+                  <div class="integrante-avatar" aria-hidden="true">
+                    <i class="far fa-user"></i>
+                  </div>
+                  <h3 class="integrante-nome">Maria Camila Nardini</h3>
+                  <p class="integrante-cargo">COORDENAÇÃO</p>
+                </div>
+              </article>
+
+              <!-- Integrante 2 (Equipe Atual) -->
+              <article class="br-card integrante-card">
+                <div class="card-content integrante-conteudo">
+                  <div class="integrante-avatar" aria-hidden="true">
+                    <i class="far fa-user"></i>
+                  </div>
+                  <h3 class="integrante-nome">Alessandra Aparecida</h3>
+                  <p class="integrante-cargo">COORDENAÇÃO</p>
+                </div>
+              </article>
+
+              <!-- Integrante 3 (Equipe Atual) -->
+              <article class="br-card integrante-card">
+  <div class="card-content integrante-conteudo">
+    <div class="integrante-avatar">
+      <img
+        src="../assets/img/equipe/fotoAlia.png"
+        alt="Foto de Alia Carvalho Resende"
+        class="integrante-foto"
+      >
+    </div>
+    <h3 class="integrante-nome">Alia Carvalho Resende</h3>
+    <p class="integrante-cargo">COLABORADORA</p>
+  </div>
+</article>
+
+             <article class="br-card integrante-card">
+  <div class="card-content integrante-conteudo">
+    <div class="integrante-avatar">
+      <img
+        src="../assets/img/equipe/foto3lis.jpeg"
+        alt="Foto de Tafiny Lis Moura Silva"
+        class="integrante-foto"
+      >
+    </div>
+    <h3 class="integrante-nome">Tafiny Lis Moura Silva</h3>
+    <p class="integrante-cargo">COLABORADORA</p>
+  </div>
+</article>
+
+              <article class="br-card integrante-card">
+  <div class="card-content integrante-conteudo">
+    <div class="integrante-avatar">
+      <img
+        src="../assets/img/equipe/fotoLara.png"
+        alt="Foto de Lara Antunes Zuleika Silva"
+        class="integrante-foto"
+      >
+    </div>
+    <h3 class="integrante-nome">Lara Antunes Zuleika Silva</h3>
+    <p class="integrante-cargo">COLABORADORA</p>
+  </div>
+</article>
+
+              <article class="br-card integrante-card">
+                <div class="card-content integrante-conteudo">
+                  <div class="integrante-avatar" aria-hidden="true">
+                    <i class="far fa-user"></i>
+                  </div>
+                  <h3 class="integrante-nome">Maria Eduarda Machado Alves </h3>
+                  <p class="integrante-cargo">COLABORADORA</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- ABA 2: MEMBROS ANTERIORES (3 CAIXAS NA GRID) -->
+          <div
+            class="tab-panel"
+            id="panel-membros-anteriores"
+            role="tabpanel"
+            aria-labelledby="tab-membros-anteriores"
+          >
+            <div class="equipe-grid">
+
+              <!-- Integrante 1 (Membros Anteriores) -->
+              <article class="br-card integrante-card">
+                <div class="card-content integrante-conteudo">
+                  <div class="integrante-avatar" aria-hidden="true">
+                    <i class="far fa-user"></i>
+                  </div>
+                  <h3 class="integrante-nome">Ex-Integrante 01</h3>
+                  <p class="integrante-cargo">MEMBRO ANTERIOR</p>
+                </div>
+              </article>
+
+              <!-- Integrante 2 (Membros Anteriores) -->
+              <article class="br-card integrante-card">
+                <div class="card-content integrante-conteudo">
+                  <div class="integrante-avatar" aria-hidden="true">
+                    <i class="far fa-user"></i>
+                  </div>
+                  <h3 class="integrante-nome">Ex-Integrante 02</h3>
+                  <p class="integrante-cargo">MEMBRO ANTERIOR</p>
+                </div>
+              </article>
+
+              <!-- Integrante 3 (Membros Anteriores) -->
+              <article class="br-card integrante-card">
+                <div class="card-content integrante-conteudo">
+                  <div class="integrante-avatar" aria-hidden="true">
+                    <i class="far fa-user"></i>
+                  </div>
+                  <h3 class="integrante-nome">Ex-Integrante 03</h3>
+                  <p class="integrante-cargo">MEMBRO ANTERIOR</p>
+                </div>
+              </article>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 3. RODAPÉ INSTITUCIONAL (FOOTER) -->
+  <footer class="footer-site">
+    <div class="footer-logo-gov">
+      <a href="https://www.gov.br" target="_blank" title="Acessar portal gov.br">
+        <img src="../assets/img/logos/gov-br.png" alt="gov.br">
+      </a>
+    </div>
+
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>O PROJETO</h4>
+        <ul>
+          <li><a href="../index.html">Início</a></li>
+          <li><a href="./sobre.html">Sobre Nós</a></li>
+          <li><a href="./acoes.html">Nossas Ações</a></li>
+          <li><a href="#">Contato</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>CONTEÚDO E AÇÕES</h4>
+        <ul>
+          <li><a href="./eventos.html">Eventos</a></li>
+          <li><a href="./material.html">Materiais</a></li>
+          <li><a href="./publicacoes.html">Publicações</a></li>
+          <li><a href="./premiacoes.html">Premiações</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>INSTITUCIONAL</h4>
+        <ul>
+          <li><a href="https://facom.ufu.br/" target="_blank">FACOM - UFU</a></li>
+          <li><a href="https://ufu.br/" target="_blank">Universidade Federal de Uberlândia</a></li>
+          <li><a href="https://www.gov.br/acessoainformacao/pt-br" target="_blank">Acesso à Informação</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-redes-sociais">
+        <p class="titulo-redes">REDES SOCIAIS</p>
+        <div class="redes-icones">
+          <a href="https://www.instagram.com/includegirls.ufu/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <i class="fab fa-instagram" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.facebook.com/includegirls.ufu/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <i class="fab fa-facebook-f" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-parceiros">
+        <a href="https://facom.ufu.br/" target="_blank" title="Acessar site da FACOM">
+          <img src="../assets/img/logos/facom-azul.png" alt="FACOM" style="height: 30px; margin-right: 16px;">
+        </a>
+        <a href="https://ufu.br/" target="_blank" title="Acessar portal ufu.br">
+          <img src="../assets/img/logos/ufu_blue.svg" alt="UFU" style="height: 30px;">
+        </a>
+        <a href="https://meninas.sbc.org.br/" target="_blank" title="Acessar site meninas digitais">
+          <img src="../assets/img/logos/meninasDigitaisLogo.png" alt="Meninas Digitais" style="height: 60px; margin-right: 16px;">
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Web Components oficiais do GovBR-DS -->
+  <script type="module" src="../node_modules/@govbr-ds/webcomponents/dist/webcomponents/webcomponents.esm.js"></script>
+  <!-- Script principal do site -->
+  <script src="../assets/js/main.js"></script>
+
+  <!-- Controle das Abas (.br-tab) -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const tabContainers = document.querySelectorAll('.equipe-br-tab');
+
+      tabContainers.forEach((tabRoot) => {
+        const tabItems = Array.from(tabRoot.querySelectorAll('.tab-item'));
+        const tabButtons = Array.from(tabRoot.querySelectorAll('[role="tab"]'));
+        const tabPanels = Array.from(tabRoot.querySelectorAll('[role="tabpanel"]'));
+
+        function activateTab(targetButton) {
+          const targetPanelId = targetButton.getAttribute('data-panel');
+
+          tabItems.forEach((item) => item.classList.remove('active'));
+          tabButtons.forEach((btn) => btn.setAttribute('aria-selected', 'false'));
+          tabPanels.forEach((panel) => panel.classList.remove('active'));
+
+          const parentItem = targetButton.closest('.tab-item');
+          if (parentItem) parentItem.classList.add('active');
+          targetButton.setAttribute('aria-selected', 'true');
+
+          const targetPanel = tabRoot.querySelector(`#${targetPanelId}`);
+          if (targetPanel) targetPanel.classList.add('active');
+        }
+
+        tabButtons.forEach((btn) => {
+          btn.addEventListener('click', () => activateTab(btn));
+        });
+      });
+    });
+  </script>
+</body>
+</html>
