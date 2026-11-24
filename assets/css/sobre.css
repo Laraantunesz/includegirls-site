@@ -192,3 +192,11 @@
   background-color: #000000;
   color: #ffffff;
 }
+/* Centraliza o botão "Conheça a Equipe!" na página Sobre */
+.main-sobre .btn-conheca {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: 32px;
+}
