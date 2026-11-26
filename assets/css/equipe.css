@@ -15,18 +15,30 @@
 .in-memoriam-section {
   max-width: 780px;
   margin: 0 auto 48px auto;
+  text-align: center;
 }
 
-.in-memoriam-titulo {
+.in-memoriam-section h1.titulo-destaque {
+  display: block;
+  width: 100%;
   text-align: center;
-  font-family: var(--font-family-base);
+  color: #493364;
+  font-family: var(--font-family-base, 'Rawline', sans-serif);
   font-size: 32px;
-  font-weight: 600;
-  color: var(--include-preto);
-  margin: 0 0 28px 0;
+  font-weight: 700;
+  margin: 0 auto 32px auto;
   line-height: 1.25;
 }
 
+.in-memoriam-section h1.titulo-destaque::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color: #493364;
+  margin: 12px auto 0;
+  border-radius: 2px;
+}
 .br-card.in-memoriam-card {
   background-color: #f9dbf2;
   border-radius: 28px;
@@ -37,7 +49,7 @@
 
 .br-card.in-memoriam-card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 8px 20px var(--include-magenta);
+  box-shadow: 0 5px 20px var(--include-magenta);
 }
 
 .in-memoriam-layout {
@@ -192,7 +204,7 @@
   background-color: var(--surface-card-bg);
   border: 1px solid #f2d5e8;
   border-radius: 16px;
-  box-shadow: 0 4px 12px var(--include-magenta);
+  box-shadow: 0 2px 12px var(--include-magenta);
   margin: 0;
   height: 100%;
   transition: transform 0.2s ease, box-shadow 0.2s ease;

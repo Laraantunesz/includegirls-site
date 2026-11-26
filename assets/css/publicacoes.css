@@ -101,7 +101,7 @@
 }
 
 .card-publicacao:hover {
-transform: translateY(-3px);
+  transform: translateY(-3px);
   box-shadow: 0 8px 20px var(--include-magenta);
 }
 
