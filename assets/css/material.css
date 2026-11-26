@@ -1,0 +1,249 @@
+/* ======================================================= */
+/* CONTAINER PRINCIPAL CENTRALIZADO (PADRÃO GOVBR-DS)      */
+/* ======================================================= */
+.container-alinhamento.main-material,
+.container-alinhamento.main-acoes {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 32px 64px 32px;
+}
+
+h1.titulo-destaque {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin: 32px auto 32px auto;
+  color: #493364;
+  font-family: 'Rawline', Arial, sans-serif;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+h1.titulo-destaque::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color: #493364;
+  margin: 12px auto 0;
+  border-radius: 2px;
+}
+
+/* Utilitário de acessibilidade para títulos ocultos visualmente */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ======================================================= */
+/* GRADE DE POSTS CENTRALIZADA (PADRÃO GOVBR-DS)           */
+/* ======================================================= */
+.posts-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 28px;
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+/* ======================================================= */
+/* CARD INDIVIDUAL DE POST (EXTENSÃO DO .br-card GOVBR-DS) */
+/* ======================================================= */
+.br-card.post-card {
+  width: 100%;
+  max-width: 340px;
+  flex: 1 1 310px;
+  background-color: var(--surface-card-bg);
+  border: 1px solid var(--surface-card-border);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px var(--include-magenta);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  cursor: default;
+  transition: box-shadow 0.25s ease;
+}
+
+.br-card.post-card:hover,
+.br-card.post-card.is-expanded {
+  box-shadow: 0 8px 20px var(--include-roxo-escuro);
+}
+
+/* Cabeçalho do Card: Imagem + Botão Seta no canto superior */
+.br-card.post-card .card-header.post-card-media {
+  position: relative;
+  padding: 0;
+  margin: 0;
+  border-bottom: none;
+  background-color: var(--interactive-light);
+  width: 100%;
+  height: 190px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.br-card.post-card .card-header.post-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Botão Seta Superior (Padrão GovBR-DS .br-button.circle.small) */
+.br-button.circle.small.post-card-toggle {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 3;
+  width: 34px;
+  height: 34px;
+  min-width: 34px !important;
+  min-height: 34px !important;
+  padding: 0 !important;
+  border-radius: 50% !important;
+  background-color: #ffffff !important;
+  color: var(--include-roxo-escuro) !important;
+  border: 1px solid rgba(73, 51, 100, 0.2) !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.25s ease;
+}
+
+.br-button.circle.small.post-card-toggle:hover {
+  background-color: var(--include-roxo-escuro) !important;
+  color: #ffffff !important;
+  background-image: none !important;
+}
+
+.br-button.circle.small.post-card-toggle:focus-visible {
+  outline: 3px solid var(--include-magenta);
+  outline-offset: 2px;
+}
+
+.br-button.circle.small.post-card-toggle i {
+  font-size: 14px;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.br-card.post-card.is-expanded .post-card-toggle i {
+  transform: rotate(180deg);
+}
+
+/* Corpo do Card: Título e Descrição */
+.br-card.post-card .card-content.post-card-body {
+  padding: 24px 22px 24px 22px;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  font-family: 'Rawline', Arial, Helvetica, sans-serif;
+}
+
+.post-card-titulo {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--include-roxo-escuro);
+  margin: 0 0 0px 0;
+}
+
+.post-card-descricao {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #555555;
+  margin: 0;
+}
+
+/* ======================================================= */
+/* ÁREA DESENROLÁVEL INFERIOR (.card-footer GOVBR-DS)      */
+/* ======================================================= */
+.br-card.post-card .card-footer.post-card-drawer {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.32s cubic-bezier(0.4, 0, 0.2, 1), padding 0.32s ease, border-color 0.32s ease;
+  padding: 0 22px;
+  margin: 0;
+  background-color: var(--interactive-light);
+  border-top: 1px solid transparent;
+}
+
+.br-card.post-card.is-expanded .card-footer.post-card-drawer {
+  grid-template-rows: 1fr;
+  padding: 16px 22px 20px 22px;
+  border-top-color: rgba(73, 51, 100, 0.15);
+}
+
+.post-card-drawer-inner {
+  overflow: hidden;
+}
+
+.post-card-links-lista {
+  list-style: disc;
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+  font-family: 'Rawline', Arial, Helvetica, sans-serif;
+}
+
+.post-card-links-lista li {
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+/* Estilização específica para os textos clicáveis de Identidade visual e Manual de marca */
+.post-card-links-lista a {
+  color: var(--include-roxo-escuro);
+  font-weight: 700;
+  text-decoration: underline;
+  word-break: break-word;
+  transition: color 0.2s ease;
+}
+
+.post-card-links-lista a:hover,
+.post-card-links-lista a:focus {
+  color: var(--include-magenta);
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+.post-card-links-lista a:focus-visible {
+  outline: 2px solid var(--include-roxo-escuro);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+/* ======================================================= */
+/* RESPONSIVIDADE (TABLET E CELULAR)                       */
+/* ======================================================= */
+@media (max-width: 768px) {
+  .container-alinhamento.main-material,
+  .container-alinhamento.main-acoes {
+    padding: 28px 16px 48px 16px;
+  }
+
+  .br-card.post-card {
+    max-width: 100%;
+    flex: 1 1 100%;
+  }
+
+  .br-card.post-card .card-header.post-card-media {
+    height: 200px;
+  }
+}

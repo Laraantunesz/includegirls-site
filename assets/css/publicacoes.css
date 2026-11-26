@@ -33,6 +33,23 @@
   margin-top: 32px;
 }
 
+/* Breadcrumb */
+.breadcrumb {
+  font-size: 14px;
+  color: var(--include-roxo-escuro);
+  margin-bottom: 40px;
+}
+
+.breadcrumb a {
+  color: var(--include-roxo-escuro);
+  text-decoration: none;
+}
+
+.breadcrumb .separador {
+  margin: 0 8px;
+  color: #999;
+}
+
 /* Botões de Filtro por Ano */
 .filtros-ano {
   display: flex;
