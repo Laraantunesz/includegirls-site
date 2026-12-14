@@ -17,6 +17,10 @@
   <link rel="stylesheet" href="../assets/css/style.css">
   <!-- 2. Estilo Específico desta página -->
   <link rel="stylesheet" href="../assets/css/sobre.css">
+ <!-- 3. Gráficos - funcionamento-->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+<script src="../assets/js/sobre-dados.js" defer></script>
+<script src="../assets/js/sobre-graficos.js" defer></script>
 </head>
 <body>
 
@@ -195,12 +199,121 @@
     Além disso, buscamos dar visibilidade ao tema fomentando discussões sobre desafios e oportunidades para mulheres na TI através das nossas redes sociais.</p>
       </div>
     </section>
+<!-- Seção de Dados e Impacto -->
+<section class="secao-graficos">
+  <h1 class="titulo-destaque">Nossos Números na FACOM</h1>
+  <p class="subtitulo-secao">Evolução da presença feminina comparada à masculina nos cursos de computação da UFU (2021–2026).</p>
 
-    <div class="btn-conheca">
+  <!-- 1. Cards de Resumo Rápido -->
+  <div class="kpi-container">
+    <div class="kpi-card">
+      <div class="kpi-header">
+        <span class="kpi-title">Ingressantes</span>
+        <i class="fas fa-user-plus kpi-icon"></i>
+      </div>
+      <div class="kpi-value value-magenta">18,0% <span class="kpi-label">Mulheres</span></div>
+      <div class="kpi-sub">383 de 2.123 ingressantes (2021–2026)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-header">
+        <span class="kpi-title">Formadas</span>
+        <i class="fas fa-graduation-cap kpi-icon"></i>
+      </div>
+      <div class="kpi-value value-magenta">15,0% <span class="kpi-label">Mulheres</span></div>
+      <div class="kpi-sub">79 de 525 formandas(os) (2021–2026)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-header">
+        <span class="kpi-title">Evasão</span>
+        <i class="fas fa-user-slash kpi-icon"></i>
+      </div>
+      <div class="kpi-value value-magenta">16,1% <span class="kpi-label">Mulheres</span></div>
+      <div class="kpi-sub">226 de 1.404 evasões (2021–2026)</div>
+    </div>
+  </div>
+
+  <!-- 2. Painel Interativo de Filtros -->
+  <div class="graficos-card-main">
+    <div class="filtros-container">
+      <div class="filtro-grupo">
+        <span class="filtro-label">Métrica:</span>
+        <div class="btn-group" id="filtro-metrica">
+          <button class="btn-filtro active" data-metrica="ingressantes">Ingressantes</button>
+          <button class="btn-filtro" data-metrica="formados">Formados</button>
+          <button class="btn-filtro" data-metrica="evasao">Evasão</button>
+        </div>
+      </div>
+
+      <div class="filtro-grupo">
+        <span class="filtro-label">Curso:</span>
+        <div class="btn-group" id="filtro-curso">
+          <button class="btn-filtro active" data-curso="todos">Todos</button>
+          <button class="btn-filtro" data-curso="bcc">BCC</button>
+          <button class="btn-filtro" data-curso="bsi-udi">BSI-UDI</button>
+          <button class="btn-filtro" data-curso="bsi-mc">BSI-MC</button>
+          <button class="btn-filtro" data-curso="bia">BIA</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Aviso especial para cursos sem dados de formatura (ex: BIA) -->
+    <div id="aviso-dados-vazio" class="aviso-vazio" style="display: none;">
+      <i class="fas fa-info-circle"></i>
+      <span>O curso de BIA iniciou em 2026 e ainda não possui turmas formadas.</span>
+    </div>
+
+    <!-- Área de Gráficos Lado a Lado -->
+    <div class="visualizacao-grid" id="area-graficos">
+      <div class="chart-wrapper main-chart">
+        <div class="chart-header">
+          <h3 id="titulo-grafico-barras">Evolução Anual — Ingressantes</h3>
+          <span id="subtitulo-grafico-barras" class="chart-subtitle">Todos os cursos da FACOM • 2021–2026</span>
+        </div>
+        <div class="chart-canvas-container">
+          <canvas id="chartBarrasAnual"></canvas>
+        </div>
+      </div>
+
+      <div class="chart-wrapper donut-chart">
+        <div class="chart-header">
+          <h3>Proporção Geral Acumulada</h3>
+          <span id="subtitulo-grafico-donut" class="chart-subtitle">Total do período (2021–2026)</span>
+        </div>
+        <div class="chart-canvas-container">
+          <canvas id="chartDonutProporcao"></canvas>
+        </div>
+      </div>
+    </div>
+
+  <!-- 3. Tabela de Acessibilidade (Opcional / Sanfona) -->
+  <details class="acordeao-dados">
+    <summary class="acordeao-header">
+      <i class="fas fa-table"></i> Ver dados em formato de tabela (Acessível)
+    </summary>
+    <div class="acordeao-content table-responsive">
+      <table class="tabela-dados-facom" id="tabela-dados">
+        <thead>
+          <tr>
+            <th>Ano</th>
+            <th>Feminino</th>
+            <th>Masculino</th>
+            <th>Total</th>
+            <th>% Feminino</th>
+          </tr>
+        </thead>
+        <tbody id="corpo-tabela-dados">
+          <!-- Preenchido dinamicamente via JS -->
+        </tbody>
+      </table>
+    </div>
+  </details>
+</section>
+
+    <!--<div class="btn-conheca">
       <br-button id="btn-conheca-equipe" emphasis="primary" onclick="window.location.href='./equipe.html'">
         Conheça a Equipe!
       </br-button>
-    </div>
+    </div>-->
 
   </main>
 <!-- Web Components oficiais do GovBR-DS -->
