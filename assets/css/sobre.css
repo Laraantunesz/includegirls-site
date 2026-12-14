@@ -3,8 +3,7 @@
 /* ======================================================= */
 
 .main-sobre {
-  padding: 40px 32px;
-  font-family: 'Arial', sans-serif;
+  padding: 40px 32px;font-family: var(--font-family-base, 'Rawline', sans-serif);font-family: 'Arial', sans-serif;
 }
 
 /* Breadcrumb */
@@ -97,11 +96,6 @@
   text-align: justify;
 }
 
-/* Grid: Equipe e Desenvolvedores */
-.secao-equipe {
-  text-align: center;
-  margin-bottom: 64px;
-}
 
 .titulo-secao {
   color: #493364;
@@ -115,48 +109,6 @@
   margin-bottom: 32px;
 }
 
-.cards-equipe-grid {
-  display: flex;
-  justify-content: center;
-  gap: 24px;
-  flex-wrap: wrap;
-}
-
-.card-perfil {
-  background: #ffffff;
-  border-radius: 12px;
-  padding: 32px 24px;
-  width: 260px; /* Largura fixa do quadradinho */
-  text-align: center;
-  box-shadow: 0 2px 8px var(--include-rosa-claro);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  border: 1px solid #eaeaea;
-}
-
-/* Fotos e Iniciais Redondas */
-.foto-perfil {
-  width: 80px;
-  height: 80px;
-  border-radius: 50%;
-  object-fit: cover;
-  margin-bottom: 16px;
-}
-
-.foto-iniciais {
-  width: 80px;
-  height: 80px;
-  border-radius: 50%;
-  background-color: var(--include-roxo-escuro);
-  color: #ffffff;
-  font-size: 28px;
-  font-weight: bold;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 16px;
-}
 
 .card-perfil h3 {
   font-size: 16px;
@@ -164,34 +116,7 @@
   margin-bottom: 4px;
 }
 
-.card-perfil .cargo {
-  font-size: 11px;
-  color: #888;
-  text-transform: uppercase;
-  margin-bottom: 24px;
-}
 
-/* Botão do GitHub do Desenvolvedor */
-.btn-github {
-  background-color: #24292e;
-  color: #ffffff;
-  padding: 8px 0;
-  width: 100%;
-  border-radius: 6px;
-  text-decoration: none;
-  font-size: 13px;
-  font-weight: 600;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 8px;
-  transition: background-color 0.2s;
-}
-
-.btn-github:hover {
-  background-color: #000000;
-  color: #ffffff;
-}
 /* Centraliza o botão "Conheça a Equipe!" na página Sobre */
 .main-sobre .btn-conheca {
   display: flex;
@@ -199,4 +124,263 @@
   align-items: center;
   width: 100%;
   margin-top: 32px;
+}
+
+
+/* ======================================================= */
+/* GRÁFICOS                                       */
+/* ======================================================= */
+
+.secao-graficos {
+  max-width: 960px; /* mesma largura do .cards-missao-grid logo acima */
+  margin: 48px auto;
+  padding: 0;
+}
+
+.secao-graficos .titulo-destaque {
+  display: block;
+  width: 100%;
+  text-align: center;
+  font-family: var(--font-family-base, 'Rawline', sans-serif);
+}
+
+.subtitulo-secao {
+  color:var(--include-roxo-escuro);
+  font-size: 1rem;
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+/* KPIs */
+.kpi-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.kpi-card {
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 14px;
+  padding: 20px 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.kpi-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 2px 8px var(--include-rosa-claro)
+
+}
+
+.kpi-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.kpi-title {
+  color:var(--include-roxo-escuro);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.kpi-icon {
+  color: #7a6b8a;
+  opacity: 0.7;
+}
+
+.kpi-value {
+  font-size: 1.85rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.value-magenta { color: var(--include-magenta); }
+.value-purple { color: var(--include-roxo-escuro); }
+
+.kpi-label {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #555555;
+}
+
+.kpi-sub {
+  font-size: 0.8rem;
+  color:var(--include-roxo-escuro);
+  margin-top: 4px;
+}
+
+/* Card Principal */
+.graficos-card-main {
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  margin-bottom: 24px;
+}
+
+/* Filtros */
+.filtros-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid #f2ebf7;
+  padding-bottom: 20px;
+}
+
+.filtro-grupo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.filtro-label {
+  font-weight: 600;
+  color:var(--include-roxo-escuro);
+  font-size: 0.95rem;
+}
+
+.btn-group {
+  display: flex;
+  background: #faf7fc;
+  padding: 4px;
+  border-radius: 30px;
+  border: 1px solid #f2ebf7;
+}
+
+/* Evita interferência de gradientes do GovBR-DS */
+.btn-filtro {
+  appearance: none !important;
+  background-image: none !important;
+  background: transparent;
+  border: none;
+  border-radius: 20px;
+  padding: 6px 16px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color:var(--include-roxo-escuro);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-filtro:hover {
+  color: var(--include-roxo-escuro);
+  background: rgba(73, 51, 100, 0.25);
+}
+
+.btn-filtro.active {
+  background:var(--include-roxo-escuro) !important;
+  color: #ffffff !important;
+  box-shadow: 0 2px 8px var(--include-roxo-escuro);
+}
+
+#filtro-curso .btn-filtro.active {
+  background: var(--include-roxo-escuro)!important;
+  box-shadow: 0 2px 8px rgba(73, 51, 100, 0.25);
+}
+
+/* Layout de Gráficos */
+.visualizacao-grid {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 28px;
+}
+.chart-wrapper {
+  background: #ffffff;
+  border: 1px solid #f6f3f9;
+  border-radius: 12px;
+  padding: 20px;
+  min-width: 0; /* impede o canvas de esticar/borrar dentro do grid */
+}
+
+.chart-header {
+  margin-bottom: 16px;
+  min-height: 46px; /* garante que os dois gráficos comecem na mesma altura */
+}
+
+.chart-header h3 {
+  font-size: 1.1rem;
+  color:var(--include-roxo-escuro);
+  font-weight: 700;
+  margin: 0;
+}
+
+.chart-subtitle {
+  font-size: 0.8rem;
+  color:var(--include-roxo-escuro);
+}
+
+.chart-canvas-container {
+  position: relative;
+  height: 320px;
+  width: 100%;
+}
+
+/* Aviso de falta de dados */
+.aviso-vazio {
+  background: #faf7fc;
+  border: 1px solid #f2ebf7;
+  border-radius: 12px;
+  padding: 32px;
+  text-align: center;
+  color: var(--include-roxo-escuro);
+  margin: 20px 0;
+}
+
+.aviso-vazio i {
+  font-size: 1.8rem;
+  color: var(--include-magenta);
+  margin-bottom: 10px;
+  display: block;
+}
+
+/* Acordeão / Tabela */
+.acordeao-dados {
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-top: 28px;
+}
+
+.acordeao-header {
+  padding: 16px 20px;
+  font-weight: 600;
+  color: var(--include-roxo-escuro);
+  cursor: pointer;
+  user-select: none;
+}
+
+.acordeao-content {
+  padding: 20px;
+  border-top: 1px solid #f2ebf7;
+}
+
+.tabela-dados-facom {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabela-dados-facom th,
+.tabela-dados-facom td {
+  padding: 10px 14px;
+  text-align: center;
+  border-bottom: 1px solid #f2ebf7;
+}
+
+.tabela-dados-facom th {
+  background: #faf7fc;
+  color: var(--include-roxo-escuro);
+  font-weight: 600;
+}
+
+@media (max-width: 680px) {
+  .secao-graficos {
+    padding: 0 16px;
+  }
 }
